@@ -1,22 +1,22 @@
 {
-  "generated": "2026-11-28T08:10:14.909303+11:00",
+  "generated": "2026-11-29T08:10:14.670860+11:00",
   "weather": {
-    "temp": 21,
-    "feels": 23,
-    "cond": "Overcast",
-    "today_hi": 31,
-    "today_lo": 20,
+    "temp": 22,
+    "feels": 24,
+    "cond": "Clear",
+    "today_hi": 28,
+    "today_lo": 17,
     "days": [
-      {
-        "label": "Sun 29",
-        "cond": "Drizzle",
-        "hi": 28,
-        "lo": 18
-      },
       {
         "label": "Mon 30",
         "cond": "Drizzle",
         "hi": 21,
+        "lo": 14
+      },
+      {
+        "label": "Tue 1",
+        "cond": "Overcast",
+        "hi": 22,
         "lo": 15
       }
     ]
@@ -48,8 +48,8 @@
     "name": "Falcon 9 Block 5 | USSF-380",
     "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Sun 29 Nov, 3:39 PM",
-    "countdown": "in ~31 hours"
+    "when": "Sun 29 Nov, 5:26 PM",
+    "countdown": "in ~9 hours"
   },
   "news": [
     {
@@ -60,7 +60,7 @@
           "teaser": "Used Cybertruck prices are up 10 to 15% in the month since Tesla announced it would end production of its electric pickup, according to listing data from CarGurus and Visor. Some dealers are pushing it much further. One in New Jersey now wants $150,790 for a used Cyberbeast, about $36,000 more than Tesla charges for a brand-new one.",
           "link": "https://electrek.co/2026/11/27/used-cybertruck-prices-jump-after-tesla-kills-it/",
           "source": "Electrek",
-          "age": "4h ago"
+          "age": "28h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
-          "teaser": "Atmos Space Cargo will fly its first Phoenix cargo-return capsule on SpaceX's Bandwagon 3 rideshare mission, which is scheduled to launch this spring.",
-          "link": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
-          "source": "Space.com",
-          "age": "2h ago"
+          "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+          "teaser": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA\u2019s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
+          "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+          "source": "Spaceflight Now",
+          "age": "1h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "GXO doubling down on robotics in 2027",
-          "teaser": "GXO didn't disclose which providers it would increase deployments with, but let's take a look at the existing technologies in its portfolio.",
-          "link": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
-          "source": "The Robot Report",
-          "age": "7h ago"
+          "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+          "teaser": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch",
+          "age": "just now"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Ansel Adams",
-    "title": "Canyon de Chelly National Monument",
-    "year": "1933\u20131942",
-    "credit": "U.S. National Archives (public domain)",
-    "file": "ansel-adams--canyon-de-chelly-national-monument.jpg"
+    "photographer": "Dorothea Lange",
+    "title": "Migrant Mother",
+    "year": "1936",
+    "credit": "U.S. Library of Congress (public domain)",
+    "file": "dorothea-lange--migrant-mother.jpg"
   }
 }
