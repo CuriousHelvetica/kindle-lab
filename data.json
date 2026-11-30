@@ -1,23 +1,23 @@
 {
-  "generated": "2026-11-30T08:10:15.872871+11:00",
+  "generated": "2026-12-01T08:10:17.181765+11:00",
   "weather": {
     "temp": 19,
-    "feels": 16,
-    "cond": "Clear",
+    "feels": 18,
+    "cond": "Overcast",
     "today_hi": 23,
     "today_lo": 15,
     "days": [
       {
-        "label": "Tue 1",
-        "cond": "Light drizzle",
-        "hi": 23,
-        "lo": 15
-      },
-      {
         "label": "Wed 2",
-        "cond": "Partly cloudy",
+        "cond": "Mainly clear",
         "hi": 34,
         "lo": 14
+      },
+      {
+        "label": "Thu 3",
+        "cond": "Drizzle",
+        "hi": 37,
+        "lo": 21
       }
     ]
   },
@@ -25,30 +25,30 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 358.54,
-      "chg": 2.9600134277343955,
-      "pct": 0.832446577285874
+      "price": 354.0,
+      "chg": -4.540008544921875,
+      "pct": -1.266248796988315
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 400.0,
-      "chg": 19.8599853515625,
-      "pct": 5.224386959086505
+      "price": 413.73,
+      "chg": 13.730000000000018,
+      "pct": 3.432500000000004
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 133.59,
-      "chg": 6.149997558593753,
-      "pct": 4.825798368468621
+      "price": 137.92,
+      "chg": 4.3300036621093625,
+      "pct": 3.2412634035541386
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James \u201cJim\u201d A. Lovell)",
-    "status": "Launch in Flight",
-    "pad": "Cape Canaveral SFS, FL, USA",
-    "when": "Mon 30 Nov, 2:47 AM",
+    "name": "Falcon 9 Block 5 | USSF-380",
+    "status": "Launch Successful",
+    "pad": "Vandenberg SFB, CA, USA",
+    "when": "Mon 30 Nov, 3:22 PM",
     "countdown": "imminent"
   },
   "news": [
@@ -56,11 +56,11 @@
       "tag": "Tesla",
       "items": [
         {
-          "title": "Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K",
-          "teaser": "Used Cybertruck prices are up 10 to 15% in the month since Tesla announced it would end production of its electric pickup, according to listing data from CarGurus and Visor. Some dealers are pushing it much further. One in New Jersey now wants $150,790 for a used Cyberbeast, about $36,000 more than Tesla charges for a brand-new one.",
-          "link": "https://electrek.co/2026/11/27/used-cybertruck-prices-jump-after-tesla-kills-it/",
-          "source": "Electrek",
-          "age": "2d ago"
+          "title": "Tesla Semi charging receipt highlights major energy cost edge over diesel",
+          "teaser": "A recent charging session at Tesla\u2019s new Megacharger for Semi in Hodgkins, Illinois, delivered 734.48 kWh to a Tesla Semi for just $161.58, a flat rate of $0.22 per kWh. The receipt, shared publicly, offers one of the first clear looks at public Megacharger pricing for the production Semi as Tesla expands its dedicated truck",
+          "link": "https://www.teslarati.com/tesla-semi-charging-major-energy-cost-edge-over-diesel/",
+          "source": "Teslarati",
+          "age": "2h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
-          "teaser": "A SpaceX Falcon 9 rocket launched Northrop Grumman's robotic Cygnus XL freighter today (Nov. 29), sending more than 5 tons of cargo to the International Space Station.",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
+          "teaser": "A new report claims that Iran has been using SpaceX's Starlink satellites to support attacks against U.S. troops. But the company says there's no evidence of this.",
+          "link": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
           "source": "Space.com",
-          "age": "10h ago"
+          "age": "1h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-          "teaser": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-          "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "title": "OpenAI\u2019s latest model cracked a historical mystery. That\u2019s a warning for the future.",
+          "teaser": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+          "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
           "source": "TechCrunch",
-          "age": "5h ago"
+          "age": "1h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Clarence H. White",
-    "title": "The Orchard",
-    "year": "1902",
-    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
-    "file": "clarence-h-white--the-orchard.jpg"
+    "photographer": "Carleton Watkins",
+    "title": "Cathedral Rock, Yosemite",
+    "year": "1861",
+    "credit": "Public domain, via Wikimedia Commons",
+    "file": "carleton-watkins--cathedral-rock-yosemite.jpg"
   }
 }
