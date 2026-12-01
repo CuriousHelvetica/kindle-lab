@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-01T08:10:17.181765+11:00",
+  "generated": "2026-12-02T08:10:16.719956+11:00",
   "weather": {
-    "temp": 19,
-    "feels": 18,
-    "cond": "Overcast",
-    "today_hi": 23,
+    "temp": 21,
+    "feels": 21,
+    "cond": "Clear",
+    "today_hi": 34,
     "today_lo": 15,
     "days": [
       {
-        "label": "Wed 2",
-        "cond": "Mainly clear",
-        "hi": 34,
-        "lo": 14
-      },
-      {
         "label": "Thu 3",
-        "cond": "Drizzle",
+        "cond": "Mainly clear",
         "hi": 37,
         "lo": 21
+      },
+      {
+        "label": "Fri 4",
+        "cond": "Light showers",
+        "hi": 39,
+        "lo": 20
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 354.0,
-      "chg": -4.540008544921875,
-      "pct": -1.266248796988315
+      "price": 351.19,
+      "chg": -2.8100000000000023,
+      "pct": -0.793785310734464
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 413.73,
-      "chg": 13.730000000000018,
-      "pct": 3.432500000000004
+      "price": 424.46,
+      "chg": 10.729989013671855,
+      "pct": 2.5934761145539507
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 137.92,
-      "chg": 4.3300036621093625,
-      "pct": 3.2412634035541386
+      "price": 137.5,
+      "chg": -0.4199981689453125,
+      "pct": -0.3045230383710092
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | USSF-380",
-    "status": "Launch Successful",
+    "name": "Falcon 9 Block 5 | NROL-132",
+    "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Mon 30 Nov, 3:22 PM",
-    "countdown": "imminent"
+    "when": "Fri 4 Dec, 7:16 AM",
+    "countdown": "in ~47 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Semi charging receipt highlights major energy cost edge over diesel",
-          "teaser": "A recent charging session at Tesla\u2019s new Megacharger for Semi in Hodgkins, Illinois, delivered 734.48 kWh to a Tesla Semi for just $161.58, a flat rate of $0.22 per kWh. The receipt, shared publicly, offers one of the first clear looks at public Megacharger pricing for the production Semi as Tesla expands its dedicated truck",
-          "link": "https://www.teslarati.com/tesla-semi-charging-major-energy-cost-edge-over-diesel/",
+          "title": "Tesla FSD\u2019s Reality View will get a \u2018point and go\u2019 feature soon",
+          "teaser": "Tesla Full Self-Driving\u2019s new \u201cReality View\u201d is set to get a new feature that Elon Musk says will act like a \u201cpoint and go\u201d gesture to enable seamless travel in areas where precision is most important. Musk said that Tesla is preparing a point release for Full Self-Driving (Supervised) v15 that will let drivers point",
+          "link": "https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/",
           "source": "Teslarati",
-          "age": "2h ago"
+          "age": "1h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
-          "teaser": "A new report claims that Iran has been using SpaceX's Starlink satellites to support attacks against U.S. troops. But the company says there's no evidence of this.",
-          "link": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
+          "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+          "teaser": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
+          "link": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
           "source": "Space.com",
-          "age": "1h ago"
+          "age": "just now"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "OpenAI\u2019s latest model cracked a historical mystery. That\u2019s a warning for the future.",
-          "teaser": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-          "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "title": "There\u2019s a lot of open-source robotics data all of a sudden",
+          "teaser": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
           "source": "TechCrunch",
-          "age": "1h ago"
+          "age": "just now"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Carleton Watkins",
-    "title": "Cathedral Rock, Yosemite",
-    "year": "1861",
-    "credit": "Public domain, via Wikimedia Commons",
-    "file": "carleton-watkins--cathedral-rock-yosemite.jpg"
+    "photographer": "Arthur Rothstein",
+    "title": "Farmer and Sons Walking in a Dust Storm, Cimarron County, Oklahoma",
+    "year": "1936",
+    "credit": "U.S. Library of Congress (public domain)",
+    "file": "arthur-rothstein--farmer-and-sons-walking-in-a-dust-storm-cimarron-county-okla.jpg"
   }
 }
