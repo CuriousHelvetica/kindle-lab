@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-02T08:10:16.719956+11:00",
+  "generated": "2026-12-03T08:10:16.214807+11:00",
   "weather": {
-    "temp": 21,
-    "feels": 21,
-    "cond": "Clear",
-    "today_hi": 34,
-    "today_lo": 15,
+    "temp": 27,
+    "feels": 27,
+    "cond": "Overcast",
+    "today_hi": 37,
+    "today_lo": 22,
     "days": [
       {
-        "label": "Thu 3",
-        "cond": "Mainly clear",
-        "hi": 37,
+        "label": "Fri 4",
+        "cond": "Thunderstorm",
+        "hi": 39,
         "lo": 21
       },
       {
-        "label": "Fri 4",
-        "cond": "Light showers",
-        "hi": 39,
-        "lo": 20
+        "label": "Sat 5",
+        "cond": "Light drizzle",
+        "hi": 27,
+        "lo": 19
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 351.19,
-      "chg": -2.8100000000000023,
-      "pct": -0.793785310734464
+      "price": 350.95,
+      "chg": -0.24000244140626137,
+      "pct": -0.06833977041994646
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 424.46,
-      "chg": 10.729989013671855,
-      "pct": 2.5934761145539507
+      "price": 424.59,
+      "chg": 0.13000854492185,
+      "pct": 0.030629163534629432
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 137.5,
-      "chg": -0.4199981689453125,
-      "pct": -0.3045230383710092
+      "price": 139.87,
+      "chg": 2.3700000000000045,
+      "pct": 1.7236363636363672
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | NROL-132",
+    "name": "Falcon 9 Block 5 | CHORUS",
     "status": "Go for Launch",
-    "pad": "Vandenberg SFB, CA, USA",
-    "when": "Fri 4 Dec, 7:16 AM",
-    "countdown": "in ~47 hours"
+    "pad": "Cape Canaveral SFS, FL, USA",
+    "when": "Fri 4 Dec, 11:55 PM",
+    "countdown": "in ~39 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla FSD\u2019s Reality View will get a \u2018point and go\u2019 feature soon",
-          "teaser": "Tesla Full Self-Driving\u2019s new \u201cReality View\u201d is set to get a new feature that Elon Musk says will act like a \u201cpoint and go\u201d gesture to enable seamless travel in areas where precision is most important. Musk said that Tesla is preparing a point release for Full Self-Driving (Supervised) v15 that will let drivers point",
-          "link": "https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/",
-          "source": "Teslarati",
-          "age": "1h ago"
+          "title": "Terafab, Musk\u2019s case for a Tesla-SpaceX merger, is already slipping",
+          "teaser": "Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back because the facility meant to house it isn\u2019t ready, according to a new report from The Information (paywalled).",
+          "link": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+          "source": "Electrek",
+          "age": "just now"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
-          "teaser": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
-          "link": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
-          "source": "Space.com",
-          "age": "just now"
+          "title": "Elon Musk says SpaceX will make another Starship process autonomous",
+          "teaser": "Elon Musk has stated that the stacking of Starship vehicles at Starbase will become fully automated and completed in under five minutes. Musk revealed the plans after responding to a time-lapse of Ship 42 being placed atop Booster 22. In current operations the main lift takes roughly half an hour, with additional time required for",
+          "link": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
+          "source": "Teslarati",
+          "age": "3h ago"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "There\u2019s a lot of open-source robotics data all of a sudden",
-          "teaser": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+          "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
+          "teaser": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+          "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Arthur Rothstein",
-    "title": "Farmer and Sons Walking in a Dust Storm, Cimarron County, Oklahoma",
+    "photographer": "Walker Evans",
+    "title": "Allie Mae Burroughs",
     "year": "1936",
     "credit": "U.S. Library of Congress (public domain)",
-    "file": "arthur-rothstein--farmer-and-sons-walking-in-a-dust-storm-cimarron-county-okla.jpg"
+    "file": "walker-evans--allie-mae-burroughs.jpg"
   }
 }
