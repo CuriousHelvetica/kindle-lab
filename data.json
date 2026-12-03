@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-03T08:10:16.214807+11:00",
+  "generated": "2026-12-04T08:10:33.376822+11:00",
   "weather": {
-    "temp": 27,
-    "feels": 27,
-    "cond": "Overcast",
-    "today_hi": 37,
-    "today_lo": 22,
+    "temp": 28,
+    "feels": 29,
+    "cond": "Clear",
+    "today_hi": 39,
+    "today_lo": 20,
     "days": [
       {
-        "label": "Fri 4",
-        "cond": "Thunderstorm",
-        "hi": 39,
-        "lo": 21
+        "label": "Sat 5",
+        "cond": "Overcast",
+        "hi": 28,
+        "lo": 18
       },
       {
-        "label": "Sat 5",
-        "cond": "Light drizzle",
-        "hi": 27,
-        "lo": 19
+        "label": "Sun 6",
+        "cond": "Fog",
+        "hi": 31,
+        "lo": 20
       }
     ]
   },
@@ -25,23 +25,23 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 350.95,
-      "chg": -0.24000244140626137,
-      "pct": -0.06833977041994646
+      "price": 346.85,
+      "chg": -4.100012207031227,
+      "pct": -1.1682610241975322
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 424.59,
-      "chg": 0.13000854492185,
-      "pct": 0.030629163534629432
+      "price": 424.76,
+      "chg": 0.1700036621093659,
+      "pct": 0.04003948834773682
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 139.87,
-      "chg": 2.3700000000000045,
-      "pct": 1.7236363636363672
+      "price": 138.74,
+      "chg": -1.129995117187491,
+      "pct": -0.8078895807787405
     }
   ],
   "launch": {
@@ -49,16 +49,16 @@
     "status": "Go for Launch",
     "pad": "Cape Canaveral SFS, FL, USA",
     "when": "Fri 4 Dec, 11:55 PM",
-    "countdown": "in ~39 hours"
+    "countdown": "in ~15 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Terafab, Musk\u2019s case for a Tesla-SpaceX merger, is already slipping",
-          "teaser": "Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back because the facility meant to house it isn\u2019t ready, according to a new report from The Information (paywalled).",
-          "link": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+          "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+          "teaser": "A California judge has sided with the state in its race discrimination case against Tesla. In a tentative decision, Judge Peter Borkon found that discrimination against Black workers, including in pay and promotions, was \u201cstandard operating procedure\u201d at the Fremont factory and across Tesla\u2019s California operations. The New York Times broke the news yesterday, and Reuters followed today.",
+          "link": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
           "source": "Electrek",
           "age": "just now"
         }
@@ -72,7 +72,7 @@
           "teaser": "Elon Musk has stated that the stacking of Starship vehicles at Starbase will become fully automated and completed in under five minutes. Musk revealed the plans after responding to a time-lapse of Ship 42 being placed atop Booster 22. In current operations the main lift takes roughly half an hour, with additional time required for",
           "link": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
           "source": "Teslarati",
-          "age": "3h ago"
+          "age": "27h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
-          "teaser": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-          "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-          "source": "TechCrunch",
+          "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+          "teaser": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.",
+          "link": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+          "source": "The Robot Report",
           "age": "just now"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Walker Evans",
-    "title": "Allie Mae Burroughs",
-    "year": "1936",
-    "credit": "U.S. Library of Congress (public domain)",
-    "file": "walker-evans--allie-mae-burroughs.jpg"
+    "photographer": "Alfred Stieglitz",
+    "title": "The Flatiron",
+    "year": "1903",
+    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
+    "file": "alfred-stieglitz--the-flatiron.jpg"
   }
 }
