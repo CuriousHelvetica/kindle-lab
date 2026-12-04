@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-04T08:10:33.376822+11:00",
+  "generated": "2026-12-05T08:10:16.365314+11:00",
   "weather": {
-    "temp": 28,
-    "feels": 29,
+    "temp": 22,
+    "feels": 24,
     "cond": "Clear",
-    "today_hi": 39,
-    "today_lo": 20,
+    "today_hi": 30,
+    "today_lo": 18,
     "days": [
       {
-        "label": "Sat 5",
-        "cond": "Overcast",
-        "hi": 28,
-        "lo": 18
+        "label": "Sun 6",
+        "cond": "Light drizzle",
+        "hi": 30,
+        "lo": 20
       },
       {
-        "label": "Sun 6",
-        "cond": "Fog",
-        "hi": 31,
-        "lo": 20
+        "label": "Mon 7",
+        "cond": "Light drizzle",
+        "hi": 36,
+        "lo": 16
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 346.85,
-      "chg": -4.100012207031227,
-      "pct": -1.1682610241975322
+      "price": 345.87,
+      "chg": -0.9800061035156205,
+      "pct": -0.2825446407007248
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 424.76,
-      "chg": 0.1700036621093659,
-      "pct": 0.04003948834773682
+      "price": 410.65,
+      "chg": -14.110009765625023,
+      "pct": -3.3218781055708786
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 138.74,
-      "chg": -1.129995117187491,
-      "pct": -0.8078895807787405
+      "price": 132.01,
+      "chg": -6.730005493164072,
+      "pct": -4.850803824925371
     }
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | CHORUS",
-    "status": "Go for Launch",
+    "status": "Launch Successful",
     "pad": "Cape Canaveral SFS, FL, USA",
     "when": "Fri 4 Dec, 11:55 PM",
-    "countdown": "in ~15 hours"
+    "countdown": "imminent"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
-          "teaser": "A California judge has sided with the state in its race discrimination case against Tesla. In a tentative decision, Judge Peter Borkon found that discrimination against Black workers, including in pay and promotions, was \u201cstandard operating procedure\u201d at the Fremont factory and across Tesla\u2019s California operations. The New York Times broke the news yesterday, and Reuters followed today.",
-          "link": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
-          "source": "Electrek",
-          "age": "just now"
+          "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn\u2019t what you think",
+          "teaser": "Tesla CEO Elon Musk just confirmed that the company will have a Cybertruck v2, but the entire idea of it will surprise you. Musk stated on X today that Tesla would one day have \u201cCybertruck v2 made using SI and Optimus that can be highly customized per owner.\u201d It echoes a supporting argument for Tesla\u2019s",
+          "link": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
+          "source": "Teslarati",
+          "age": "1h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Elon Musk says SpaceX will make another Starship process autonomous",
-          "teaser": "Elon Musk has stated that the stacking of Starship vehicles at Starbase will become fully automated and completed in under five minutes. Musk revealed the plans after responding to a time-lapse of Ship 42 being placed atop Booster 22. In current operations the main lift takes roughly half an hour, with additional time required for",
-          "link": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
-          "source": "Teslarati",
-          "age": "27h ago"
+          "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
+          "teaser": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
+          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+          "source": "Space.com",
+          "age": "7h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
-          "teaser": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.",
-          "link": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
-          "source": "The Robot Report",
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "teaser": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "source": "TechCrunch",
           "age": "just now"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Alfred Stieglitz",
-    "title": "The Flatiron",
-    "year": "1903",
-    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
-    "file": "alfred-stieglitz--the-flatiron.jpg"
+    "photographer": "Edward Steichen",
+    "title": "Moonlight \u2014 The Pond",
+    "year": "1904",
+    "credit": "Public domain, via Wikimedia Commons",
+    "file": "edward-steichen--moonlight-the-pond.jpg"
   }
 }
