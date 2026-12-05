@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-05T08:10:16.365314+11:00",
+  "generated": "2026-12-06T08:10:16.649500+11:00",
   "weather": {
-    "temp": 22,
-    "feels": 24,
-    "cond": "Clear",
-    "today_hi": 30,
-    "today_lo": 18,
+    "temp": 23,
+    "feels": 26,
+    "cond": "Light drizzle",
+    "today_hi": 29,
+    "today_lo": 20,
     "days": [
-      {
-        "label": "Sun 6",
-        "cond": "Light drizzle",
-        "hi": 30,
-        "lo": 20
-      },
       {
         "label": "Mon 7",
         "cond": "Light drizzle",
-        "hi": 36,
-        "lo": 16
+        "hi": 35,
+        "lo": 17
+      },
+      {
+        "label": "Tue 8",
+        "cond": "Overcast",
+        "hi": 24,
+        "lo": 14
       }
     ]
   },
@@ -45,10 +45,10 @@
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | CHORUS",
-    "status": "Launch Successful",
-    "pad": "Cape Canaveral SFS, FL, USA",
-    "when": "Fri 4 Dec, 11:55 PM",
+    "name": "Falcon 9 Block 5 | NROL-132",
+    "status": "Launch in Flight",
+    "pad": "Vandenberg SFB, CA, USA",
+    "when": "Sun 6 Dec, 8:00 AM",
     "countdown": "imminent"
   },
   "news": [
@@ -56,9 +56,9 @@
       "tag": "Tesla",
       "items": [
         {
-          "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn\u2019t what you think",
-          "teaser": "Tesla CEO Elon Musk just confirmed that the company will have a Cybertruck v2, but the entire idea of it will surprise you. Musk stated on X today that Tesla would one day have \u201cCybertruck v2 made using SI and Optimus that can be highly customized per owner.\u201d It echoes a supporting argument for Tesla\u2019s",
-          "link": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
+          "title": "Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote",
+          "teaser": "Tesla, Zoox, and Waymo now have a clear path to executing autonomous, driverless airport pickups in California after a California Public Utilities Commission (CPUC) vote on December 3, 2026. In a unanimous 5-0 vote, the CPUC adopted Decision D.26-12-001, which supports and opens the door for robotaxi passenger service at airports across everyone one of",
+          "link": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
           "source": "Teslarati",
           "age": "1h ago"
         }
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
-          "teaser": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
-          "source": "Space.com",
-          "age": "7h ago"
+          "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+          "teaser": "This will be the fifth mission of 2026 supporting the NRO\u2019s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+          "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+          "source": "Spaceflight Now",
+          "age": "2h ago"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "teaser": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+          "teaser": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Edward Steichen",
-    "title": "Moonlight \u2014 The Pond",
+    "photographer": "Edward S. Curtis",
+    "title": "Canyon de Chelly, Navajo",
     "year": "1904",
     "credit": "Public domain, via Wikimedia Commons",
-    "file": "edward-steichen--moonlight-the-pond.jpg"
+    "file": "edward-s-curtis--canyon-de-chelly-navajo.jpg"
   }
 }
