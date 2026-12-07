@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-07T08:10:16.460657+11:00",
+  "generated": "2026-12-08T08:10:17.131440+11:00",
   "weather": {
-    "temp": 30,
-    "feels": 28,
+    "temp": 18,
+    "feels": 17,
     "cond": "Clear",
-    "today_hi": 33,
-    "today_lo": 16,
+    "today_hi": 23,
+    "today_lo": 14,
     "days": [
-      {
-        "label": "Tue 8",
-        "cond": "Overcast",
-        "hi": 24,
-        "lo": 14
-      },
       {
         "label": "Wed 9",
         "cond": "Overcast",
-        "hi": 34,
+        "hi": 33,
         "lo": 14
+      },
+      {
+        "label": "Thu 10",
+        "cond": "Light drizzle",
+        "hi": 28,
+        "lo": 16
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 345.87,
-      "chg": -0.9800061035156205,
-      "pct": -0.2825446407007248
+      "price": 349.46,
+      "chg": 3.5900048828124795,
+      "pct": 1.0379636665493681
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 410.65,
-      "chg": -14.110009765625023,
-      "pct": -3.3218781055708786
+      "price": 368.12,
+      "chg": -42.52999389648437,
+      "pct": -10.356750159164797
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 132.01,
-      "chg": -6.730005493164072,
-      "pct": -4.850803824925371
+      "price": 128.2,
+      "chg": -3.809994506835949,
+      "pct": -2.886140947940615
     }
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | OneWeb 21",
-    "status": "Go for Launch",
+    "status": "Launch Successful",
     "pad": "Vandenberg SFB, CA, USA",
     "when": "Tue 8 Dec, 2:50 AM",
-    "countdown": "in ~18 hours"
+    "countdown": "imminent"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla now markets SpaceX\u2019s Starlink to owners with a $99 Mini deal",
-          "teaser": "Tesla is using its customer email list to sell a SpaceX product. Owners in the US and Canada are getting a Tesla \u201cHoliday offer\u201d for a $99 Starlink Mini and a free first month of Roam satellite internet, valid through December 31. The timing is awkward. Tesla\u2019s board is in the middle of negotiating a merger with SpaceX, and this blurs the line between the two companies a little more before shareholders get a say.",
-          "link": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
+          "title": "Tesla\u2019s \u2018Full Self-Driving\u2019 goes viral in China after launch but for the wrong reasons",
+          "teaser": "It took Tesla\u2019s \u201cFull Self-Driving\u201d less than three days in China to rack up a guardrail strike, a pillar crash, a string of red lights and a detour onto a pedestrian street, all filmed and posted to Weibo. The mistake quickly started trending on Chinese social media.",
+          "link": "https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/",
           "source": "Electrek",
-          "age": "4h ago"
+          "age": "5h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
-          "teaser": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-          "source": "Space.com",
-          "age": "18h ago"
+          "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
+          "teaser": "In a wide-ranging interview on the Tim Pool Show, Elon Musk outlined SpaceX\u2019s projected timelines for Starship missions to the Moon and Mars. The discussion focused on the practical steps required before human landings, emphasizing uncrewed tests to validate systems. Musk stated that SpaceX will probably land Starship on Mars within five or six years.",
+          "link": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
+          "source": "Teslarati",
+          "age": "just now"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
-          "teaser": "This was probably inevitable.",
-          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "teaser": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+          "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
           "source": "TechCrunch",
-          "age": "just now"
+          "age": "1h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Eug\u00e8ne Atget",
-    "title": "Saint-Cloud",
-    "year": "1906",
-    "credit": "Public domain, via Wikimedia Commons",
-    "file": "eugene-atget--saint-cloud.jpg"
+    "photographer": "Julia Margaret Cameron",
+    "title": "Julia Jackson",
+    "year": "1867",
+    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
+    "file": "julia-margaret-cameron--julia-jackson.jpg"
   }
 }
