@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-08T08:10:17.131440+11:00",
+  "generated": "2026-12-09T08:10:15.225086+11:00",
   "weather": {
-    "temp": 18,
-    "feels": 17,
+    "temp": 21,
+    "feels": 20,
     "cond": "Clear",
-    "today_hi": 23,
-    "today_lo": 14,
+    "today_hi": 29,
+    "today_lo": 13,
     "days": [
       {
-        "label": "Wed 9",
-        "cond": "Overcast",
-        "hi": 33,
-        "lo": 14
+        "label": "Thu 10",
+        "cond": "Mainly clear",
+        "hi": 28,
+        "lo": 15
       },
       {
-        "label": "Thu 10",
+        "label": "Fri 11",
         "cond": "Light drizzle",
         "hi": 28,
         "lo": 16
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 349.46,
-      "chg": 3.5900048828124795,
-      "pct": 1.0379636665493681
+      "price": 354.05,
+      "chg": 4.590008544921886,
+      "pct": 1.313457522221658
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 368.12,
-      "chg": -42.52999389648437,
-      "pct": -10.356750159164797
+      "price": 364.7,
+      "chg": -3.4199951171875114,
+      "pct": -0.9290435625749666
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 128.2,
-      "chg": -3.809994506835949,
-      "pct": -2.886140947940615
+      "price": 135.125,
+      "chg": 6.9250030517578125,
+      "pct": 5.401718577695149
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | OneWeb 21",
-    "status": "Launch Successful",
+    "name": "Falcon 9 Block 5 | NROL-53",
+    "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Tue 8 Dec, 2:50 AM",
-    "countdown": "imminent"
+    "when": "Fri 11 Dec, 1:01 AM",
+    "countdown": "in ~40 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla\u2019s \u2018Full Self-Driving\u2019 goes viral in China after launch but for the wrong reasons",
-          "teaser": "It took Tesla\u2019s \u201cFull Self-Driving\u201d less than three days in China to rack up a guardrail strike, a pillar crash, a string of red lights and a detour onto a pedestrian street, all filmed and posted to Weibo. The mistake quickly started trending on Chinese social media.",
-          "link": "https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/",
+          "title": "Tesla\u2019s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+          "teaser": "Tesla has unveiled its 2026 Holiday Update, and \u201cFull Self-Driving\u201d v15 sits at the top of the list. Older Model 3 and Model Y vehicles with Intel chips also finally get Grok. The package is bigger than last year\u2019s. Beyond the games and Santa Mode, it adds an XL font, touchscreen seat and mirror controls, and a rear display you can switch off entirely.",
+          "link": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
           "source": "Electrek",
-          "age": "5h ago"
+          "age": "just now"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
-          "teaser": "In a wide-ranging interview on the Tim Pool Show, Elon Musk outlined SpaceX\u2019s projected timelines for Starship missions to the Moon and Mars. The discussion focused on the practical steps required before human landings, emphasizing uncrewed tests to validate systems. Musk stated that SpaceX will probably land Starship on Mars within five or six years.",
-          "link": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
+          "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
+          "teaser": "Elon Musk broke his silence more than 14 hours after Tesla and SpaceX ended months of merger talks, offering a brief, characteristically irreverent response on X that highlighted the awkward reality of one executive leading both companies. Replying to a post that suggested the CEOs of both firms \u201cshould get the CEOs of both companies",
+          "link": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
           "source": "Teslarati",
-          "age": "just now"
+          "age": "2h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Suno wants to redefine what counts as AI-generated music with new label",
-          "teaser": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-          "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "teaser": "\u201cWhen you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,\u201d Kong told TechCrunch. \u201cAnd we think that's a huge missing link within agents today\u201d",
+          "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
           "source": "TechCrunch",
-          "age": "1h ago"
+          "age": "just now"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Julia Margaret Cameron",
-    "title": "Julia Jackson",
-    "year": "1867",
+    "photographer": "Gustave Le Gray",
+    "title": "The Great Wave, S\u00e8te",
+    "year": "1857",
     "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
-    "file": "julia-margaret-cameron--julia-jackson.jpg"
+    "file": "gustave-le-gray--the-great-wave-sete.jpg"
   }
 }
