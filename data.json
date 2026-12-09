@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-09T08:10:15.225086+11:00",
+  "generated": "2026-12-10T08:10:15.420624+11:00",
   "weather": {
     "temp": 21,
-    "feels": 20,
+    "feels": 22,
     "cond": "Clear",
     "today_hi": 29,
-    "today_lo": 13,
+    "today_lo": 15,
     "days": [
       {
-        "label": "Thu 10",
-        "cond": "Mainly clear",
-        "hi": 28,
-        "lo": 15
-      },
-      {
         "label": "Fri 11",
-        "cond": "Light drizzle",
+        "cond": "Overcast",
         "hi": 28,
         "lo": 16
+      },
+      {
+        "label": "Sat 12",
+        "cond": "Light drizzle",
+        "hi": 28,
+        "lo": 20
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 354.05,
-      "chg": 4.590008544921886,
-      "pct": 1.313457522221658
+      "price": 352.27,
+      "chg": -1.7799877929687682,
+      "pct": -0.5027504178335458
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 364.7,
-      "chg": -3.4199951171875114,
-      "pct": -0.9290435625749666
+      "price": 349.02,
+      "chg": -15.680012207031268,
+      "pct": -4.29942738749625
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 135.125,
-      "chg": 6.9250030517578125,
-      "pct": 5.401718577695149
+      "price": 137.98,
+      "chg": 2.8499951171874898,
+      "pct": 2.1090764554171844
     }
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | NROL-53",
     "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Fri 11 Dec, 1:01 AM",
-    "countdown": "in ~40 hours"
+    "when": "Fri 11 Dec, 1:00 AM",
+    "countdown": "in ~16 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla\u2019s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
-          "teaser": "Tesla has unveiled its 2026 Holiday Update, and \u201cFull Self-Driving\u201d v15 sits at the top of the list. Older Model 3 and Model Y vehicles with Intel chips also finally get Grok. The package is bigger than last year\u2019s. Beyond the games and Santa Mode, it adds an XL font, touchscreen seat and mirror controls, and a rear display you can switch off entirely.",
-          "link": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
-          "source": "Electrek",
-          "age": "just now"
+          "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
+          "teaser": "Tesla has started expanding Full Self-Driving (Supervised) v15 across the United States after an initial Early Access wave that began on November 21. CEO Elon Musk previously stated that the version would reach wide release in December, timed with the launch of the 2026 Holiday Update. The current build of FSD v15.0.3 has started to",
+          "link": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+          "source": "Teslarati",
+          "age": "2h ago"
         }
       ]
     },
@@ -68,10 +68,10 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
-          "teaser": "Elon Musk broke his silence more than 14 hours after Tesla and SpaceX ended months of merger talks, offering a brief, characteristically irreverent response on X that highlighted the awkward reality of one executive leading both companies. Replying to a post that suggested the CEOs of both firms \u201cshould get the CEOs of both companies",
-          "link": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
-          "source": "Teslarati",
+          "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
+          "teaser": "SpaceX is sending a Super Heavy booster to Florida ahead of Starship's first launch from the Sunshine State, which is targeted for January 2027.",
+          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
+          "source": "Space.com",
           "age": "2h ago"
         }
       ]
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-          "teaser": "\u201cWhen you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,\u201d Kong told TechCrunch. \u201cAnd we think that's a huge missing link within agents today\u201d",
-          "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "teaser": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+          "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Gustave Le Gray",
-    "title": "The Great Wave, S\u00e8te",
-    "year": "1857",
-    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
-    "file": "gustave-le-gray--the-great-wave-sete.jpg"
+    "photographer": "Eadweard Muybridge",
+    "title": "The Horse in Motion",
+    "year": "1878",
+    "credit": "Public domain, via Wikimedia Commons",
+    "file": "eadweard-muybridge--the-horse-in-motion.jpg"
   }
 }
