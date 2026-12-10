@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-10T08:10:15.420624+11:00",
+  "generated": "2026-12-11T08:10:23.864816+11:00",
   "weather": {
-    "temp": 21,
-    "feels": 22,
+    "temp": 22,
+    "feels": 23,
     "cond": "Clear",
     "today_hi": 29,
     "today_lo": 15,
     "days": [
       {
-        "label": "Fri 11",
-        "cond": "Overcast",
-        "hi": 28,
-        "lo": 16
-      },
-      {
         "label": "Sat 12",
         "cond": "Light drizzle",
-        "hi": 28,
+        "hi": 29,
         "lo": 20
+      },
+      {
+        "label": "Sun 13",
+        "cond": "Fog",
+        "hi": 36,
+        "lo": 22
       }
     ]
   },
@@ -25,30 +25,30 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 352.27,
-      "chg": -1.7799877929687682,
-      "pct": -0.5027504178335458
+      "price": 341.43,
+      "chg": -10.839989013671868,
+      "pct": -3.0771820909362675
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 349.02,
-      "chg": -15.680012207031268,
-      "pct": -4.29942738749625
+      "price": 347.87,
+      "chg": -1.1499890136718705,
+      "pct": -0.3294908744114432
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 137.98,
-      "chg": 2.8499951171874898,
-      "pct": 2.1090764554171844
+      "price": 139.22,
+      "chg": 1.2400042724609364,
+      "pct": 0.8986840925183818
     }
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | NROL-53",
     "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Fri 11 Dec, 1:00 AM",
+    "when": "Sat 12 Dec, 1:00 AM",
     "countdown": "in ~16 hours"
   },
   "news": [
@@ -56,11 +56,11 @@
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
-          "teaser": "Tesla has started expanding Full Self-Driving (Supervised) v15 across the United States after an initial Early Access wave that began on November 21. CEO Elon Musk previously stated that the version would reach wide release in December, timed with the launch of the 2026 Holiday Update. The current build of FSD v15.0.3 has started to",
-          "link": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
-          "source": "Teslarati",
-          "age": "2h ago"
+          "title": "Tesla loses California robotaxi secrecy fight, but the rules don\u2019t even apply to it yet",
+          "teaser": "California\u2019s utility regulator now requires more robotaxi operators to publish where and when their vehicles can drive themselves, brushing aside Tesla\u2019s argument that this information is a trade secret. But Tesla doesn\u2019t have to publish anything.",
+          "link": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
+          "source": "Electrek",
+          "age": "3h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
-          "teaser": "SpaceX is sending a Super Heavy booster to Florida ahead of Starship's first launch from the Sunshine State, which is targeted for January 2027.",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
-          "source": "Space.com",
-          "age": "2h ago"
+          "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+          "teaser": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+          "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+          "source": "Spaceflight Now",
+          "age": "19h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-          "teaser": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-          "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "teaser": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+          "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
           "source": "TechCrunch",
-          "age": "just now"
+          "age": "2h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Eadweard Muybridge",
-    "title": "The Horse in Motion",
-    "year": "1878",
-    "credit": "Public domain, via Wikimedia Commons",
-    "file": "eadweard-muybridge--the-horse-in-motion.jpg"
+    "photographer": "Edward S. Curtis",
+    "title": "The Vanishing Race \u2014 Navaho",
+    "year": "1904",
+    "credit": "U.S. Library of Congress (public domain)",
+    "file": "edward-s-curtis--the-vanishing-race-navaho.jpg"
   }
 }
