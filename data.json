@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-12T08:10:16.769601+11:00",
+  "generated": "2026-12-13T08:10:15.285603+11:00",
   "weather": {
-    "temp": 23,
-    "feels": 26,
-    "cond": "Overcast",
-    "today_hi": 29,
-    "today_lo": 20,
+    "temp": 24,
+    "feels": 27,
+    "cond": "Mainly clear",
+    "today_hi": 37,
+    "today_lo": 21,
     "days": [
       {
-        "label": "Sun 13",
-        "cond": "Fog",
-        "hi": 38,
-        "lo": 22
+        "label": "Mon 14",
+        "cond": "Showers",
+        "hi": 36,
+        "lo": 21
       },
       {
-        "label": "Mon 14",
-        "cond": "Thunderstorm",
-        "hi": 42,
-        "lo": 22
+        "label": "Tue 15",
+        "cond": "Light drizzle",
+        "hi": 33,
+        "lo": 19
       }
     ]
   },
@@ -45,22 +45,22 @@
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | NROL-53",
-    "status": "Launch Successful",
+    "name": "Falcon 9 Block 5 | USSF-321",
+    "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Sat 12 Dec, 1:00 AM",
-    "countdown": "imminent"
+    "when": "Mon 14 Dec, 11:11 AM",
+    "countdown": "in ~27 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Cybercab deliveries are nearing, here\u2019s what the fine print says",
-          "teaser": "Tesla is gearing up for the first deliveries of the Cybercab, and now that some owners are getting VINs and receiving paperwork, some of the fine print is revealing some of the things owners are going to put up with in order to have possession of the two-seat, ride-hailing vehicle. Tesla\u2019s Cybercab went on sale",
-          "link": "https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says/",
+          "title": "Elon Musk debunks Tesla-SpaceX merger rumors: \u2018Fake news\u2019",
+          "teaser": "Elon Musk took to X to debunk rumors regarding the now-terminated Tesla-SpaceX merger. The CEO spelled out simply that the report, which claimed Musk was more explicitly involved in the talks, was \u201cFake news.\u201d The response came from a column written by Charles Gasparino and published earlier that day, which stated that a large common",
+          "link": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
           "source": "Teslarati",
-          "age": "1h ago"
+          "age": "5h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX launches mysterious US spy satellite to orbit from California",
+          "title": "SpaceX launches mysterious US spy satellite to orbit from California (video)",
           "teaser": "SpaceX sent a classified mission for the U.S. National Reconnaissance Office to orbit today (Dec. 11), continuing a string of national security launches for the company.",
           "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
           "source": "Space.com",
-          "age": "6h ago"
+          "age": "30h ago"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "teaser": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-          "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "teaser": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Frank Hurley",
-    "title": "The Endurance Trapped in Pack Ice",
-    "year": "1915",
-    "credit": "Public domain, via Wikimedia Commons",
-    "file": "frank-hurley--the-endurance-trapped-in-pack-ice.jpg"
+    "photographer": "Lewis Hine",
+    "title": "Sadie Pfeifer, Lancaster Cotton Mills",
+    "year": "1908",
+    "credit": "U.S. National Archives (public domain)",
+    "file": "lewis-hine--sadie-pfeifer-lancaster-cotton-mills.jpg"
   }
 }
