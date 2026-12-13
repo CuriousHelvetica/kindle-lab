@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-13T08:10:15.285603+11:00",
+  "generated": "2026-12-14T08:10:15.920352+11:00",
   "weather": {
-    "temp": 24,
-    "feels": 27,
+    "temp": 31,
+    "feels": 32,
     "cond": "Mainly clear",
     "today_hi": 37,
-    "today_lo": 21,
+    "today_lo": 22,
     "days": [
       {
-        "label": "Mon 14",
-        "cond": "Showers",
-        "hi": 36,
-        "lo": 21
+        "label": "Tue 15",
+        "cond": "Heavy drizzle",
+        "hi": 34,
+        "lo": 19
       },
       {
-        "label": "Tue 15",
+        "label": "Wed 16",
         "cond": "Light drizzle",
-        "hi": 33,
-        "lo": 19
+        "hi": 24,
+        "lo": 20
       }
     ]
   },
@@ -48,19 +48,19 @@
     "name": "Falcon 9 Block 5 | USSF-321",
     "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Mon 14 Dec, 11:11 AM",
-    "countdown": "in ~27 hours"
+    "when": "Mon 14 Dec, 1:10 PM",
+    "countdown": "in ~5 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Elon Musk debunks Tesla-SpaceX merger rumors: \u2018Fake news\u2019",
-          "teaser": "Elon Musk took to X to debunk rumors regarding the now-terminated Tesla-SpaceX merger. The CEO spelled out simply that the report, which claimed Musk was more explicitly involved in the talks, was \u201cFake news.\u201d The response came from a column written by Charles Gasparino and published earlier that day, which stated that a large common",
-          "link": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+          "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+          "teaser": "Elon Musk responds after a cat refuses to move from a Tesla Cybercab in Miami.",
+          "link": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
           "source": "Teslarati",
-          "age": "5h ago"
+          "age": "15h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX launches mysterious US spy satellite to orbit from California (video)",
-          "teaser": "SpaceX sent a classified mission for the U.S. National Reconnaissance Office to orbit today (Dec. 11), continuing a string of national security launches for the company.",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
-          "source": "Space.com",
-          "age": "30h ago"
+          "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+          "teaser": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+          "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+          "source": "Spaceflight Now",
+          "age": "8h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Google may have paused its work with data labeling startup Mercor",
-          "teaser": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "title": "Claude users\u2019 biggest request is AI safety",
+          "teaser": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
           "source": "TechCrunch",
-          "age": "just now"
+          "age": "1h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Lewis Hine",
-    "title": "Sadie Pfeifer, Lancaster Cotton Mills",
-    "year": "1908",
-    "credit": "U.S. National Archives (public domain)",
-    "file": "lewis-hine--sadie-pfeifer-lancaster-cotton-mills.jpg"
+    "photographer": "Jacob Riis",
+    "title": "Bandit's Roost, 59\u00bd Mulberry Street",
+    "year": "1888",
+    "credit": "Public domain, via Wikimedia Commons",
+    "file": "jacob-riis--bandit-s-roost-5912-mulberry-street.jpg"
   }
 }
