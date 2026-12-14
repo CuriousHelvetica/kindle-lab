@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-14T08:10:15.920352+11:00",
+  "generated": "2026-12-15T08:10:15.699799+11:00",
   "weather": {
-    "temp": 31,
-    "feels": 32,
+    "temp": 24,
+    "feels": 27,
     "cond": "Mainly clear",
     "today_hi": 37,
-    "today_lo": 22,
+    "today_lo": 20,
     "days": [
-      {
-        "label": "Tue 15",
-        "cond": "Heavy drizzle",
-        "hi": 34,
-        "lo": 19
-      },
       {
         "label": "Wed 16",
         "cond": "Light drizzle",
-        "hi": 24,
+        "hi": 25,
         "lo": 20
+      },
+      {
+        "label": "Thu 17",
+        "cond": "Overcast",
+        "hi": 30,
+        "lo": 18
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 338.65,
-      "chg": -2.7799926757812727,
-      "pct": -0.8142204069403849
+      "price": 332.67,
+      "chg": -5.979993896484359,
+      "pct": -1.765833162339366
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 349.17,
-      "chg": 1.300004882812516,
-      "pct": 0.3737042288957923
+      "price": 362.57,
+      "chg": 13.399986572265618,
+      "pct": 3.8376682008631113
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 144.76,
-      "chg": 5.539998779296866,
-      "pct": 3.9793124053449755
+      "price": 146.95,
+      "chg": 2.190005493164051,
+      "pct": 1.5128527053519842
     }
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | USSF-321",
-    "status": "Go for Launch",
+    "status": "Launch Successful",
     "pad": "Vandenberg SFB, CA, USA",
     "when": "Mon 14 Dec, 1:10 PM",
-    "countdown": "in ~5 hours"
+    "countdown": "imminent"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
-          "teaser": "Elon Musk responds after a cat refuses to move from a Tesla Cybercab in Miami.",
-          "link": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
+          "title": "Tesla rolls out 2026 Holiday Update: new FSD features, Christmas theming, Roadster game",
+          "teaser": "Tesla is rolling out its 2026 Holiday Update as we speak, and it features a variety of new things including Full Self-Driving features, plenty of awesome Christmas theming, and even a new Roadster game that pairs with your phone as a game controller. The 2026 Holiday Update also came with Full Self-Driving v15.1.1, the first",
+          "link": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
           "source": "Teslarati",
-          "age": "15h ago"
+          "age": "1h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-          "teaser": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
-          "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-          "source": "Spaceflight Now",
-          "age": "8h ago"
+          "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
+          "teaser": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
+          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
+          "source": "Space.com",
+          "age": "just now"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Claude users\u2019 biggest request is AI safety",
-          "teaser": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-          "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-          "source": "TechCrunch",
-          "age": "1h ago"
+          "title": "Meet the robots helping FedEx deliver packages through the holidays",
+          "teaser": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.",
+          "link": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
+          "source": "The Robot Report",
+          "age": "just now"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Jacob Riis",
-    "title": "Bandit's Roost, 59\u00bd Mulberry Street",
-    "year": "1888",
-    "credit": "Public domain, via Wikimedia Commons",
-    "file": "jacob-riis--bandit-s-roost-5912-mulberry-street.jpg"
+    "photographer": "Gertrude K\u00e4sebier",
+    "title": "Blessed Art Thou Among Women",
+    "year": "1899",
+    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
+    "file": "gertrude-kasebier--blessed-art-thou-among-women.jpg"
   }
 }
