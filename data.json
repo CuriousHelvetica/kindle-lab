@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-15T08:10:15.699799+11:00",
+  "generated": "2026-12-16T08:10:14.511705+11:00",
   "weather": {
-    "temp": 24,
-    "feels": 27,
-    "cond": "Mainly clear",
-    "today_hi": 37,
+    "temp": 22,
+    "feels": 23,
+    "cond": "Overcast",
+    "today_hi": 26,
     "today_lo": 20,
     "days": [
       {
-        "label": "Wed 16",
+        "label": "Thu 17",
         "cond": "Light drizzle",
-        "hi": 25,
-        "lo": 20
+        "hi": 30,
+        "lo": 19
       },
       {
-        "label": "Thu 17",
-        "cond": "Overcast",
-        "hi": 30,
-        "lo": 18
+        "label": "Fri 18",
+        "cond": "Light drizzle",
+        "hi": 22,
+        "lo": 19
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 332.67,
-      "chg": -5.979993896484359,
-      "pct": -1.765833162339366
+      "price": 327.68,
+      "chg": -4.990013427734368,
+      "pct": -1.4999889458982887
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 362.57,
-      "chg": 13.399986572265618,
-      "pct": 3.8376682008631113
+      "price": 366.18,
+      "chg": 3.609992675781257,
+      "pct": 0.9956677614960895
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 146.95,
-      "chg": 2.190005493164051,
-      "pct": 1.5128527053519842
+      "price": 149.25,
+      "chg": 2.3000030517578125,
+      "pct": 1.565160326316921
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | USSF-321",
-    "status": "Launch Successful",
+    "name": "Falcon 9 Block 5 | USSF-491",
+    "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Mon 14 Dec, 1:10 PM",
-    "countdown": "imminent"
+    "when": "Thu 17 Dec, 1:21 PM",
+    "countdown": "in ~29 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla rolls out 2026 Holiday Update: new FSD features, Christmas theming, Roadster game",
-          "teaser": "Tesla is rolling out its 2026 Holiday Update as we speak, and it features a variety of new things including Full Self-Driving features, plenty of awesome Christmas theming, and even a new Roadster game that pairs with your phone as a game controller. The 2026 Holiday Update also came with Full Self-Driving v15.1.1, the first",
-          "link": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
+          "title": "Elon Musk says Tesla ownership is optional, and the board already planned for it",
+          "teaser": "Elon Musk says owning a car will be optional as Tesla's Robotaxi fleet gets cheaper.",
+          "link": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
           "source": "Teslarati",
-          "age": "1h ago"
+          "age": "4h ago"
         }
       ]
     },
@@ -72,7 +72,7 @@
           "teaser": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
           "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
           "source": "Space.com",
-          "age": "just now"
+          "age": "24h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Meet the robots helping FedEx deliver packages through the holidays",
-          "teaser": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.",
-          "link": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
-          "source": "The Robot Report",
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "teaser": "The virus works by altering a targets\u2019 configuration files, which are read every time an AI agent begins a session.",
+          "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "source": "TechCrunch",
           "age": "just now"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Gertrude K\u00e4sebier",
-    "title": "Blessed Art Thou Among Women",
-    "year": "1899",
-    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
-    "file": "gertrude-kasebier--blessed-art-thou-among-women.jpg"
+    "photographer": "Timothy H. O'Sullivan",
+    "title": "Ancient Ruins in the Ca\u00f1on de Chelle",
+    "year": "1873",
+    "credit": "Public domain, via Wikimedia Commons",
+    "file": "timothy-h-o-sullivan--ancient-ruins-in-the-canon-de-chelle.jpg"
   }
 }
