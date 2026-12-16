@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-16T08:10:14.511705+11:00",
+  "generated": "2026-12-17T08:10:17.847751+11:00",
   "weather": {
-    "temp": 22,
-    "feels": 23,
+    "temp": 23,
+    "feels": 24,
     "cond": "Overcast",
-    "today_hi": 26,
+    "today_hi": 29,
     "today_lo": 20,
     "days": [
       {
-        "label": "Thu 17",
-        "cond": "Light drizzle",
-        "hi": 30,
-        "lo": 19
+        "label": "Fri 18",
+        "cond": "Thunderstorm",
+        "hi": 23,
+        "lo": 18
       },
       {
-        "label": "Fri 18",
+        "label": "Sat 19",
         "cond": "Light drizzle",
         "hi": 22,
-        "lo": 19
+        "lo": 16
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 327.68,
-      "chg": -4.990013427734368,
-      "pct": -1.4999889458982887
+      "price": 326.57,
+      "chg": -1.1099926757812568,
+      "pct": -0.33874288958481663
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 366.18,
-      "chg": 3.609992675781257,
-      "pct": 0.9956677614960895
+      "price": 363.56,
+      "chg": -2.6199926757812477,
+      "pct": -0.7154931258357992
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 149.25,
-      "chg": 2.3000030517578125,
-      "pct": 1.565160326316921
+      "price": 147.21,
+      "chg": -2.039999999999992,
+      "pct": -1.3668341708542662
     }
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | USSF-491",
     "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Thu 17 Dec, 1:21 PM",
-    "countdown": "in ~29 hours"
+    "when": "Thu 17 Dec, 3:16 PM",
+    "countdown": "in ~7 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Elon Musk says Tesla ownership is optional, and the board already planned for it",
-          "teaser": "Elon Musk says owning a car will be optional as Tesla's Robotaxi fleet gets cheaper.",
-          "link": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
+          "title": "Tesla Full Self-Driving v15.1.2 proves unsupervised is within reach",
+          "teaser": "Tesla released its latest Full Self-Driving (Supervised) update earlier this week, and now it is making its way to a wider batch of vehicles mid-week. This is, without a doubt, the most impressive Full Self-Driving release Tesla has put out in my 16 months of ownership, and for many others who have owned longer than",
+          "link": "https://www.teslarati.com/tesla-full-self-driving-v15-1-2-unsupervised-within-reach/",
           "source": "Teslarati",
-          "age": "4h ago"
+          "age": "1h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
-          "teaser": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
-          "source": "Space.com",
-          "age": "24h ago"
+          "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+          "teaser": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force\u2019s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 8:16 p.m. PST (11:16 p.m. EST / 0416 UTC).",
+          "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+          "source": "Spaceflight Now",
+          "age": "20h ago"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "A new kind of cyberattack is targeting coding agents",
-          "teaser": "The virus works by altering a targets\u2019 configuration files, which are read every time an AI agent begins a session.",
-          "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
+          "teaser": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+          "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Timothy H. O'Sullivan",
-    "title": "Ancient Ruins in the Ca\u00f1on de Chelle",
-    "year": "1873",
+    "photographer": "Nadar",
+    "title": "Sarah Bernhardt",
+    "year": "c. 1864",
     "credit": "Public domain, via Wikimedia Commons",
-    "file": "timothy-h-o-sullivan--ancient-ruins-in-the-canon-de-chelle.jpg"
+    "file": "nadar--sarah-bernhardt.jpg"
   }
 }
