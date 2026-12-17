@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-17T08:10:17.847751+11:00",
+  "generated": "2026-12-18T08:10:13.154164+11:00",
   "weather": {
-    "temp": 23,
-    "feels": 24,
-    "cond": "Overcast",
-    "today_hi": 29,
-    "today_lo": 20,
+    "temp": 20,
+    "feels": 20,
+    "cond": "Mainly clear",
+    "today_hi": 23,
+    "today_lo": 18,
     "days": [
       {
-        "label": "Fri 18",
-        "cond": "Thunderstorm",
-        "hi": 23,
-        "lo": 18
+        "label": "Sat 19",
+        "cond": "Drizzle",
+        "hi": 22,
+        "lo": 17
       },
       {
-        "label": "Sat 19",
+        "label": "Sun 20",
         "cond": "Light drizzle",
-        "hi": 22,
-        "lo": 16
+        "hi": 24,
+        "lo": 15
       }
     ]
   },
@@ -25,41 +25,41 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 326.57,
-      "chg": -1.1099926757812568,
-      "pct": -0.33874288958481663
+      "price": 328.73,
+      "chg": 2.159992675781268,
+      "pct": 0.661417958580877
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 363.56,
-      "chg": -2.6199926757812477,
-      "pct": -0.7154931258357992
+      "price": 376.03,
+      "chg": 12.470002441406223,
+      "pct": 3.429970988322629
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 147.21,
-      "chg": -2.039999999999992,
-      "pct": -1.3668341708542662
+      "price": 152.41,
+      "chg": 5.199993286132809,
+      "pct": 3.5323640031075207
     }
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | USSF-491",
-    "status": "Go for Launch",
+    "status": "Launch Successful",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Thu 17 Dec, 3:16 PM",
-    "countdown": "in ~7 hours"
+    "when": "Thu 17 Dec, 5:19 PM",
+    "countdown": "imminent"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Full Self-Driving v15.1.2 proves unsupervised is within reach",
-          "teaser": "Tesla released its latest Full Self-Driving (Supervised) update earlier this week, and now it is making its way to a wider batch of vehicles mid-week. This is, without a doubt, the most impressive Full Self-Driving release Tesla has put out in my 16 months of ownership, and for many others who have owned longer than",
-          "link": "https://www.teslarati.com/tesla-full-self-driving-v15-1-2-unsupervised-within-reach/",
-          "source": "Teslarati",
+          "title": "Tesla claims zero Robotaxi injuries, but Waymo\u2019s rules would count two",
+          "teaser": "Tesla says its driverless \u201cRobotaxi\u201d fleet has injured zero people. Count its crashes the way Waymo counts its own, and Tesla has two injury crashes. That puts the two companies at practically the same rate: 0.64 injury crashes per million miles for Tesla and 0.63 for Waymo. But Waymo has 339 million driverless miles behind its number. Tesla has 3.1 million.",
+          "link": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+          "source": "Electrek",
           "age": "1h ago"
         }
       ]
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-          "teaser": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force\u2019s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 8:16 p.m. PST (11:16 p.m. EST / 0416 UTC).",
-          "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-          "source": "Spaceflight Now",
-          "age": "20h ago"
+          "title": "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
+          "teaser": "SpaceX rolled Booster 24 to pad 39A overnight, setting up Starship's first Florida propellant test.",
+          "link": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/",
+          "source": "Teslarati",
+          "age": "2h ago"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
-          "teaser": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-          "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "title": "Mercor acknowledges customers paused projects after security incident",
+          "teaser": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+          "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Nadar",
-    "title": "Sarah Bernhardt",
-    "year": "c. 1864",
-    "credit": "Public domain, via Wikimedia Commons",
-    "file": "nadar--sarah-bernhardt.jpg"
+    "photographer": "Harold Cazneaux",
+    "title": "Garden at Night",
+    "year": "c. 1935",
+    "credit": "State Library of New South Wales (public domain)",
+    "file": "harold-cazneaux--garden-at-night.jpg"
   }
 }
