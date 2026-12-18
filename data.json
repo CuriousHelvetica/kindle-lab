@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-18T08:10:13.154164+11:00",
+  "generated": "2026-12-19T08:10:22.596006+11:00",
   "weather": {
-    "temp": 20,
-    "feels": 20,
-    "cond": "Mainly clear",
-    "today_hi": 23,
-    "today_lo": 18,
+    "temp": 18,
+    "feels": 19,
+    "cond": "Light drizzle",
+    "today_hi": 21,
+    "today_lo": 17,
     "days": [
-      {
-        "label": "Sat 19",
-        "cond": "Drizzle",
-        "hi": 22,
-        "lo": 17
-      },
       {
         "label": "Sun 20",
         "cond": "Light drizzle",
-        "hi": 24,
+        "hi": 23,
         "lo": 15
+      },
+      {
+        "label": "Mon 21",
+        "cond": "Clear",
+        "hi": 27,
+        "lo": 14
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 328.73,
-      "chg": 2.159992675781268,
-      "pct": 0.661417958580877
+      "price": 337.76,
+      "chg": 9.029989013671866,
+      "pct": 2.746931740907411
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 376.03,
-      "chg": 12.470002441406223,
-      "pct": 3.429970988322629
+      "price": 393.33,
+      "chg": 17.30000122070311,
+      "pct": 4.600697092483037
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 152.41,
-      "chg": 5.199993286132809,
-      "pct": 3.5323640031075207
+      "price": 154.0,
+      "chg": 1.589996337890625,
+      "pct": 1.043236204767518
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | USSF-491",
-    "status": "Launch Successful",
-    "pad": "Vandenberg SFB, CA, USA",
-    "when": "Thu 17 Dec, 5:19 PM",
-    "countdown": "imminent"
+    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+    "status": "Go for Launch",
+    "pad": "Cape Canaveral SFS, FL, USA",
+    "when": "Sat 19 Dec, 7:53 PM",
+    "countdown": "in ~11 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla claims zero Robotaxi injuries, but Waymo\u2019s rules would count two",
-          "teaser": "Tesla says its driverless \u201cRobotaxi\u201d fleet has injured zero people. Count its crashes the way Waymo counts its own, and Tesla has two injury crashes. That puts the two companies at practically the same rate: 0.64 injury crashes per million miles for Tesla and 0.63 for Waymo. But Waymo has 339 million driverless miles behind its number. Tesla has 3.1 million.",
-          "link": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
-          "source": "Electrek",
-          "age": "1h ago"
+          "title": "Tesla looks to expand Robotaxi to Switzerland",
+          "teaser": "Tesla is looking to expand Robotaxi all the way to Switzerland, new filings show, as the company prepares to take its autonomous ride-hailing service international, just like it has with its Full Self-Driving suite. Tesla has filed a trademark application in Switzerland for the name \u201cTESLA ROBOT TAXI,\u201d covering autonomous electric vehicles, ride-booking software, fleet",
+          "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+          "source": "Teslarati",
+          "age": "3h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
-          "teaser": "SpaceX rolled Booster 24 to pad 39A overnight, setting up Starship's first Florida propellant test.",
-          "link": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/",
-          "source": "Teslarati",
-          "age": "2h ago"
+          "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+          "teaser": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
+          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+          "source": "Space.com",
+          "age": "just now"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Mercor acknowledges customers paused projects after security incident",
-          "teaser": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-          "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "teaser": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+          "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Harold Cazneaux",
-    "title": "Garden at Night",
-    "year": "c. 1935",
-    "credit": "State Library of New South Wales (public domain)",
-    "file": "harold-cazneaux--garden-at-night.jpg"
+    "photographer": "Jack Delano",
+    "title": "Chicago, Illinois",
+    "year": "1943",
+    "credit": "U.S. Library of Congress (public domain)",
+    "file": "jack-delano--chicago-illinois.jpg"
   }
 }
