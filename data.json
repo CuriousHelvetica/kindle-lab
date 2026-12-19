@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-19T08:10:22.596006+11:00",
+  "generated": "2026-12-20T08:10:30.674580+11:00",
   "weather": {
-    "temp": 18,
+    "temp": 19,
     "feels": 19,
-    "cond": "Light drizzle",
-    "today_hi": 21,
-    "today_lo": 17,
+    "cond": "Mainly clear",
+    "today_hi": 23,
+    "today_lo": 15,
     "days": [
       {
-        "label": "Sun 20",
-        "cond": "Light drizzle",
-        "hi": 23,
-        "lo": 15
+        "label": "Mon 21",
+        "cond": "Mainly clear",
+        "hi": 26,
+        "lo": 14
       },
       {
-        "label": "Mon 21",
-        "cond": "Clear",
-        "hi": 27,
-        "lo": 14
+        "label": "Tue 22",
+        "cond": "Overcast",
+        "hi": 28,
+        "lo": 16
       }
     ]
   },
@@ -46,21 +46,21 @@
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-    "status": "Go for Launch",
+    "status": "Launch Successful",
     "pad": "Cape Canaveral SFS, FL, USA",
-    "when": "Sat 19 Dec, 7:53 PM",
-    "countdown": "in ~11 hours"
+    "when": "Sat 19 Dec, 10:18 PM",
+    "countdown": "imminent"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla looks to expand Robotaxi to Switzerland",
-          "teaser": "Tesla is looking to expand Robotaxi all the way to Switzerland, new filings show, as the company prepares to take its autonomous ride-hailing service international, just like it has with its Full Self-Driving suite. Tesla has filed a trademark application in Switzerland for the name \u201cTESLA ROBOT TAXI,\u201d covering autonomous electric vehicles, ride-booking software, fleet",
-          "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+          "title": "Tesla improved texting in your car with Grok, but SpaceX just made it even better",
+          "teaser": "Text messaging in your Tesla with Grok just got a huge upgrade thanks to the team, who made some improvements based on our recommendations last night. Tesla rolled out a new texting with Grok feature with the Holiday Update, which improved the messaging feature within Teslas. However, a common complaint with Grok is that its",
+          "link": "https://www.teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/",
           "source": "Teslarati",
-          "age": "3h ago"
+          "age": "4h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
-          "teaser": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+          "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+          "teaser": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
+          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
           "source": "Space.com",
-          "age": "just now"
+          "age": "3h ago"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "teaser": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-          "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+          "teaser": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+          "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Jack Delano",
-    "title": "Chicago, Illinois",
-    "year": "1943",
-    "credit": "U.S. Library of Congress (public domain)",
-    "file": "jack-delano--chicago-illinois.jpg"
+    "photographer": "Ansel Adams",
+    "title": "The Tetons and the Snake River",
+    "year": "1942",
+    "credit": "U.S. National Archives (public domain)",
+    "file": "ansel-adams--the-tetons-and-the-snake-river.jpg"
   }
 }
