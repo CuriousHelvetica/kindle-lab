@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-20T08:10:30.674580+11:00",
+  "generated": "2026-12-21T08:10:15.628305+11:00",
   "weather": {
-    "temp": 19,
-    "feels": 19,
-    "cond": "Mainly clear",
-    "today_hi": 23,
-    "today_lo": 15,
+    "temp": 20,
+    "feels": 20,
+    "cond": "Clear",
+    "today_hi": 26,
+    "today_lo": 14,
     "days": [
       {
-        "label": "Mon 21",
-        "cond": "Mainly clear",
-        "hi": 26,
-        "lo": 14
-      },
-      {
         "label": "Tue 22",
-        "cond": "Overcast",
+        "cond": "Mainly clear",
         "hi": 28,
         "lo": 16
+      },
+      {
+        "label": "Wed 23",
+        "cond": "Thunderstorm, hail",
+        "hi": 36,
+        "lo": 19
       }
     ]
   },
@@ -45,22 +45,22 @@
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-    "status": "Launch Successful",
-    "pad": "Cape Canaveral SFS, FL, USA",
-    "when": "Sat 19 Dec, 10:18 PM",
-    "countdown": "imminent"
+    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+    "status": "To Be Confirmed",
+    "pad": "SpaceX Starbase, TX, USA",
+    "when": "Tue 22 Dec, 8:00 AM",
+    "countdown": "in ~23 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla improved texting in your car with Grok, but SpaceX just made it even better",
-          "teaser": "Text messaging in your Tesla with Grok just got a huge upgrade thanks to the team, who made some improvements based on our recommendations last night. Tesla rolled out a new texting with Grok feature with the Holiday Update, which improved the messaging feature within Teslas. However, a common complaint with Grok is that its",
-          "link": "https://www.teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/",
+          "title": "Tesla Cybercab riders recount police chase during their \u201crobo-date\u201d",
+          "teaser": "Tesla Cybercab riders recount how their car handled a police chase by holding its position.",
+          "link": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
           "source": "Teslarati",
-          "age": "4h ago"
+          "age": "3h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-          "teaser": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-          "source": "Space.com",
-          "age": "3h ago"
+          "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+          "teaser": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 at 3:01 p.m. CST (4:01 p.m. EST / 2101 UTC)",
+          "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+          "source": "Spaceflight Now",
+          "age": "6h ago"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-          "teaser": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
-          "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "title": "US Senate passes new chip export controls",
+          "teaser": "The House could take up the bill on Monday.",
+          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Ansel Adams",
-    "title": "The Tetons and the Snake River",
-    "year": "1942",
-    "credit": "U.S. National Archives (public domain)",
-    "file": "ansel-adams--the-tetons-and-the-snake-river.jpg"
+    "photographer": "Alfred Stieglitz",
+    "title": "The Steerage",
+    "year": "1907",
+    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
+    "file": "alfred-stieglitz--the-steerage.jpg"
   }
 }
