@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-21T08:10:15.628305+11:00",
+  "generated": "2026-12-22T08:10:24.841475+11:00",
   "weather": {
-    "temp": 20,
-    "feels": 20,
+    "temp": 21,
+    "feels": 23,
     "cond": "Clear",
-    "today_hi": 26,
-    "today_lo": 14,
+    "today_hi": 29,
+    "today_lo": 16,
     "days": [
       {
-        "label": "Tue 22",
-        "cond": "Mainly clear",
-        "hi": 28,
-        "lo": 16
+        "label": "Wed 23",
+        "cond": "Thunderstorm",
+        "hi": 35,
+        "lo": 20
       },
       {
-        "label": "Wed 23",
-        "cond": "Thunderstorm, hail",
-        "hi": 36,
-        "lo": 19
+        "label": "Thu 24",
+        "cond": "Drizzle",
+        "hi": 24,
+        "lo": 13
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 337.76,
-      "chg": 9.029989013671866,
-      "pct": 2.746931740907411
+      "price": 342.01,
+      "chg": 4.249990234374991,
+      "pct": 1.2582869823233664
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 393.33,
-      "chg": 17.30000122070311,
-      "pct": 4.600697092483037
+      "price": 391.54,
+      "chg": -1.7899865722656045,
+      "pct": -0.4550852041220443
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 154.0,
-      "chg": 1.589996337890625,
-      "pct": 1.043236204767518
+      "price": 151.77,
+      "chg": -2.2299999999999898,
+      "pct": -1.4480519480519416
     }
   ],
   "launch": {
     "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "status": "To Be Confirmed",
+    "status": "Go for Launch",
     "pad": "SpaceX Starbase, TX, USA",
-    "when": "Tue 22 Dec, 8:00 AM",
-    "countdown": "in ~23 hours"
+    "when": "Tue 22 Dec, 8:10 AM",
+    "countdown": "in ~0 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Cybercab riders recount police chase during their \u201crobo-date\u201d",
-          "teaser": "Tesla Cybercab riders recount how their car handled a police chase by holding its position.",
-          "link": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
+          "title": "Tesla could have its first Cybercab police vehicle in Texas",
+          "teaser": "The Maverick County Sheriff\u2019s Office will meet on Tuesday to finalize plans to implement a driverless, autonomous vehicle that would help identify and recover stolen vehicles in Eagle Pass, Texas. The Sheriff\u2019s Department plans to launch a Pilot Program that would potentially utilize a Tesla vehicle to detect vehicles that have been stolen, according to",
+          "link": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
           "source": "Teslarati",
-          "age": "3h ago"
+          "age": "2h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-          "teaser": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 at 3:01 p.m. CST (4:01 p.m. EST / 2101 UTC)",
-          "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-          "source": "Spaceflight Now",
-          "age": "6h ago"
+          "title": "SpaceX shares arrive in kids\u2019 Trump Accounts, Musk says more on the way",
+          "teaser": "SpaceX shares have begun arriving in children\u2019s Trump Accounts, and Elon Musk says the deposits will continue each month as more families claim their accounts. Parents have reported seeing the shares appear in recent days, confirming the first wave of a broader distribution tied to the tax-advantaged savings program. SpaceX shares are officially making it",
+          "link": "https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/",
+          "source": "Teslarati",
+          "age": "4h ago"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "US Senate passes new chip export controls",
-          "teaser": "The House could take up the bill on Monday.",
-          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+          "teaser": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Alfred Stieglitz",
-    "title": "The Steerage",
-    "year": "1907",
-    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
-    "file": "alfred-stieglitz--the-steerage.jpg"
+    "photographer": "Ansel Adams",
+    "title": "Grand Canyon National Park",
+    "year": "1933\u20131942",
+    "credit": "U.S. National Archives (public domain)",
+    "file": "ansel-adams--grand-canyon-national-park.jpg"
   }
 }
