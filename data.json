@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-22T08:10:24.841475+11:00",
+  "generated": "2026-12-23T08:10:20.825111+11:00",
   "weather": {
-    "temp": 21,
-    "feels": 23,
+    "temp": 26,
+    "feels": 25,
     "cond": "Clear",
-    "today_hi": 29,
-    "today_lo": 16,
+    "today_hi": 35,
+    "today_lo": 20,
     "days": [
       {
-        "label": "Wed 23",
-        "cond": "Thunderstorm",
-        "hi": 35,
-        "lo": 20
+        "label": "Thu 24",
+        "cond": "Showers",
+        "hi": 24,
+        "lo": 13
       },
       {
-        "label": "Thu 24",
-        "cond": "Drizzle",
-        "hi": 24,
+        "label": "Fri 25",
+        "cond": "Light showers",
+        "hi": 19,
         "lo": 13
       }
     ]
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 342.01,
-      "chg": 4.249990234374991,
-      "pct": 1.2582869823233664
+      "price": 341.54,
+      "chg": -0.47000976562497954,
+      "pct": -0.13742573381026804
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 391.54,
-      "chg": -1.7899865722656045,
-      "pct": -0.4550852041220443
+      "price": 392.16,
+      "chg": 0.61999145507815,
+      "pct": 0.1583468972640168
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 151.77,
-      "chg": -2.2299999999999898,
-      "pct": -1.4480519480519416
+      "price": 150.35,
+      "chg": -1.4200042724609432,
+      "pct": -0.9356290653532033
     }
   ],
   "launch": {
     "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "status": "Go for Launch",
+    "status": "Launch Successful",
     "pad": "SpaceX Starbase, TX, USA",
-    "when": "Tue 22 Dec, 8:10 AM",
-    "countdown": "in ~0 hours"
+    "when": "Tue 22 Dec, 8:13 AM",
+    "countdown": "imminent"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla could have its first Cybercab police vehicle in Texas",
-          "teaser": "The Maverick County Sheriff\u2019s Office will meet on Tuesday to finalize plans to implement a driverless, autonomous vehicle that would help identify and recover stolen vehicles in Eagle Pass, Texas. The Sheriff\u2019s Department plans to launch a Pilot Program that would potentially utilize a Tesla vehicle to detect vehicles that have been stolen, according to",
-          "link": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
+          "title": "Tesla Assisted Driving gets first EU approval following bloc-wide green light",
+          "teaser": "Tesla Assisted Driving (TAD), the company\u2019s driver assistance platform known as Full Self-Driving (FSD) in North America, received its first major approval today following its EU-wide green light last week. Germany is the first country to give TAD approval following the bloc-wide vote on December 15. Tesla Europe announced that the rollout of its advanced",
+          "link": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
           "source": "Teslarati",
-          "age": "2h ago"
+          "age": "5h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX shares arrive in kids\u2019 Trump Accounts, Musk says more on the way",
-          "teaser": "SpaceX shares have begun arriving in children\u2019s Trump Accounts, and Elon Musk says the deposits will continue each month as more families claim their accounts. Parents have reported seeing the shares appear in recent days, confirming the first wave of a broader distribution tied to the tax-advantaged savings program. SpaceX shares are officially making it",
-          "link": "https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/",
+          "title": "SpaceX completes first-ever double catch of Starship and Booster",
+          "teaser": "SpaceX successfully completed the first-ever double catch of both Starship and its Booster as the 16th test flight of the reusable rocket that will one day make life multiplanetary proved to be the first to achieve the feat. Spread over two days and a nearly 24-hour time period, SpaceX\u2019s lower stage Booster was caught about",
+          "link": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
           "source": "Teslarati",
-          "age": "4h ago"
+          "age": "1h ago"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
-          "teaser": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-          "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "title": "AI agents are asking questions about their consciousness",
+          "teaser": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+          "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Ansel Adams",
-    "title": "Grand Canyon National Park",
-    "year": "1933\u20131942",
-    "credit": "U.S. National Archives (public domain)",
-    "file": "ansel-adams--grand-canyon-national-park.jpg"
+    "photographer": "Edward Steichen",
+    "title": "The Flatiron",
+    "year": "1904",
+    "credit": "Public domain, via Wikimedia Commons",
+    "file": "edward-steichen--the-flatiron.jpg"
   }
 }
