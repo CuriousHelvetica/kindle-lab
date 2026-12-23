@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-23T08:10:20.825111+11:00",
+  "generated": "2026-12-24T08:10:18.423222+11:00",
   "weather": {
-    "temp": 26,
-    "feels": 25,
+    "temp": 18,
+    "feels": 15,
     "cond": "Clear",
-    "today_hi": 35,
-    "today_lo": 20,
+    "today_hi": 23,
+    "today_lo": 13,
     "days": [
       {
-        "label": "Thu 24",
-        "cond": "Showers",
-        "hi": 24,
-        "lo": 13
+        "label": "Fri 25",
+        "cond": "Thunderstorm, hail",
+        "hi": 18,
+        "lo": 12
       },
       {
-        "label": "Fri 25",
-        "cond": "Light showers",
-        "hi": 19,
-        "lo": 13
+        "label": "Sat 26",
+        "cond": "Light rain",
+        "hi": 26,
+        "lo": 14
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 341.54,
-      "chg": -0.47000976562497954,
-      "pct": -0.13742573381026804
+      "price": 342.43,
+      "chg": 0.4199902343750068,
+      "pct": 0.12280056793157039
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 392.16,
-      "chg": 0.61999145507815,
-      "pct": 0.1583468972640168
+      "price": 394.02,
+      "chg": 2.479991455078107,
+      "pct": 0.6333941362198173
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 150.35,
-      "chg": -1.4200042724609432,
-      "pct": -0.9356290653532033
+      "price": 154.91,
+      "chg": 3.139995727539059,
+      "pct": 2.068917203100336
     }
   ],
   "launch": {
-    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "status": "Launch Successful",
-    "pad": "SpaceX Starbase, TX, USA",
-    "when": "Tue 22 Dec, 8:13 AM",
-    "countdown": "imminent"
+    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+    "status": "Go for Launch",
+    "pad": "Vandenberg SFB, CA, USA",
+    "when": "Thu 24 Dec, 9:49 AM",
+    "countdown": "in ~1 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Assisted Driving gets first EU approval following bloc-wide green light",
-          "teaser": "Tesla Assisted Driving (TAD), the company\u2019s driver assistance platform known as Full Self-Driving (FSD) in North America, received its first major approval today following its EU-wide green light last week. Germany is the first country to give TAD approval following the bloc-wide vote on December 15. Tesla Europe announced that the rollout of its advanced",
-          "link": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
-          "source": "Teslarati",
-          "age": "5h ago"
+          "title": "Tesla Cybercab \u2018delivers itself\u2019 to first buyer \u2014 we\u2019ve seen this stunt",
+          "teaser": "Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer\u2019s home. If that sounds familiar, it\u2019s because Tesla did the same thing with a Model Y in June 2025. It called that one the \u201cworld\u2019s first autonomous delivery of a car,\u201d and we haven\u2019t seen it deliver another Model Y that way since.",
+          "link": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+          "source": "Electrek",
+          "age": "2h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX completes first-ever double catch of Starship and Booster",
-          "teaser": "SpaceX successfully completed the first-ever double catch of both Starship and its Booster as the 16th test flight of the reusable rocket that will one day make life multiplanetary proved to be the first to achieve the feat. Spread over two days and a nearly 24-hour time period, SpaceX\u2019s lower stage Booster was caught about",
-          "link": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
-          "source": "Teslarati",
-          "age": "1h ago"
+          "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+          "teaser": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
+          "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+          "source": "Space.com",
+          "age": "10h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "AI agents are asking questions about their consciousness",
-          "teaser": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-          "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "teaser": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+          "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
           "source": "TechCrunch",
-          "age": "just now"
+          "age": "2h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Edward Steichen",
-    "title": "The Flatiron",
-    "year": "1904",
-    "credit": "Public domain, via Wikimedia Commons",
-    "file": "edward-steichen--the-flatiron.jpg"
+    "photographer": "Ansel Adams",
+    "title": "Long's Peak from North, Rocky Mountain National Park",
+    "year": "1933\u20131942",
+    "credit": "U.S. National Archives (public domain)",
+    "file": "ansel-adams--long-s-peak-from-north-rocky-mountain-national-park.jpg"
   }
 }
