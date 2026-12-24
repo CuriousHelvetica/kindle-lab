@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-24T08:10:18.423222+11:00",
+  "generated": "2026-12-25T08:10:17.207744+11:00",
   "weather": {
-    "temp": 18,
-    "feels": 15,
-    "cond": "Clear",
-    "today_hi": 23,
+    "temp": 13,
+    "feels": 10,
+    "cond": "Thunderstorm",
+    "today_hi": 18,
     "today_lo": 13,
     "days": [
       {
-        "label": "Fri 25",
-        "cond": "Thunderstorm, hail",
-        "hi": 18,
-        "lo": 12
+        "label": "Sat 26",
+        "cond": "Light showers",
+        "hi": 26,
+        "lo": 13
       },
       {
-        "label": "Sat 26",
-        "cond": "Light rain",
-        "hi": 26,
-        "lo": 14
+        "label": "Sun 27",
+        "cond": "Light drizzle",
+        "hi": 30,
+        "lo": 15
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 342.43,
-      "chg": 0.4199902343750068,
-      "pct": 0.12280056793157039
+      "price": 345.67,
+      "chg": 3.240007324218766,
+      "pct": 0.946180940197742
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 394.02,
-      "chg": 2.479991455078107,
-      "pct": 0.6333941362198173
+      "price": 393.52,
+      "chg": -0.4999890136718932,
+      "pct": -0.12689432709327456
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 154.91,
-      "chg": 3.139995727539059,
-      "pct": 2.068917203100336
+      "price": 155.15,
+      "chg": 0.23999633789063068,
+      "pct": 0.15492630057262932
     }
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | Starlink Group 15-21",
     "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Thu 24 Dec, 9:49 AM",
-    "countdown": "in ~1 hours"
+    "when": "Sun 27 Dec, 6:18 AM",
+    "countdown": "in ~46 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Cybercab \u2018delivers itself\u2019 to first buyer \u2014 we\u2019ve seen this stunt",
-          "teaser": "Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer\u2019s home. If that sounds familiar, it\u2019s because Tesla did the same thing with a Model Y in June 2025. It called that one the \u201cworld\u2019s first autonomous delivery of a car,\u201d and we haven\u2019t seen it deliver another Model Y that way since.",
-          "link": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-          "source": "Electrek",
-          "age": "2h ago"
+          "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
+          "teaser": "Tesla has released a new video showcasing the premier feature of Full Self-Driving (Supervised) version 15.2, which is Manual Parking Spot and Parking Orientation selection, bringing closure to perhaps one of the final complaints of the suite. Parking while using Tesla Full Self-Driving has improved over the past year significantly, with instances of it parking",
+          "link": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
+          "source": "Teslarati",
+          "age": "just now"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-          "teaser": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-          "source": "Space.com",
-          "age": "10h ago"
+          "title": "Double catch: historic milestone for SpaceX\u2019s revolutionary Starship launcher",
+          "teaser": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both parts of the massive rocket during a single mission.",
+          "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+          "source": "Spaceflight Now",
+          "age": "45h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-          "teaser": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-          "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "title": "Why tech made us feel insane this year",
+          "teaser": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
           "source": "TechCrunch",
-          "age": "2h ago"
+          "age": "5h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Ansel Adams",
-    "title": "Long's Peak from North, Rocky Mountain National Park",
-    "year": "1933\u20131942",
-    "credit": "U.S. National Archives (public domain)",
-    "file": "ansel-adams--long-s-peak-from-north-rocky-mountain-national-park.jpg"
+    "photographer": "Eug\u00e8ne Atget",
+    "title": "Rue des Ursins, Paris",
+    "year": "1923",
+    "credit": "Public domain, via Wikimedia Commons",
+    "file": "eugene-atget--rue-des-ursins-paris.jpg"
   }
 }
