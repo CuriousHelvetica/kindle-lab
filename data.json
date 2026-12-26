@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-26T08:10:17.952125+11:00",
+  "generated": "2026-12-27T08:10:17.117091+11:00",
   "weather": {
-    "temp": 16,
-    "feels": 16,
-    "cond": "Overcast",
-    "today_hi": 26,
-    "today_lo": 13,
+    "temp": 18,
+    "feels": 20,
+    "cond": "Fog",
+    "today_hi": 30,
+    "today_lo": 14,
     "days": [
       {
-        "label": "Sun 27",
-        "cond": "Drizzle",
-        "hi": 29,
-        "lo": 14
+        "label": "Mon 28",
+        "cond": "Mainly clear",
+        "hi": 32,
+        "lo": 18
       },
       {
-        "label": "Mon 28",
+        "label": "Tue 29",
         "cond": "Fog",
-        "hi": 32,
-        "lo": 17
+        "hi": 30,
+        "lo": 18
       }
     ]
   },
@@ -48,19 +48,19 @@
     "name": "Falcon 9 Block 5 | Starlink Group 15-21",
     "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Sun 27 Dec, 7:00 AM",
-    "countdown": "in ~22 hours"
+    "when": "Sun 27 Dec, 9:13 AM",
+    "countdown": "in ~1 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
-          "teaser": "Tesla has released a new video showcasing the premier feature of Full Self-Driving (Supervised) version 15.2, which is Manual Parking Spot and Parking Orientation selection, bringing closure to perhaps one of the final complaints of the suite. Parking while using Tesla Full Self-Driving has improved over the past year significantly, with instances of it parking",
-          "link": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
+          "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
+          "teaser": "Tesla FSD turns Grok into a professional chauffeur while adding garage parking orientation for owners.",
+          "link": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
           "source": "Teslarati",
-          "age": "24h ago"
+          "age": "4h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Double catch: historic milestone for SpaceX\u2019s revolutionary Starship launcher",
-          "teaser": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both parts of the massive rocket during a single mission.",
-          "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+          "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+          "teaser": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company\u2019s Starlink constellation. Liftof is scheduled for 2:13 p.m. PST (5:13 p.m. EST / 2213 UTC).",
+          "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
           "source": "Spaceflight Now",
-          "age": "2d ago"
+          "age": "5h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Video Friday: Happy Robot Holidays 2026!",
-          "teaser": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.",
-          "link": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-          "source": "IEEE Spectrum",
-          "age": "4h ago"
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "teaser": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "source": "TechCrunch",
+          "age": "2h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Ansel Adams",
-    "title": "Yellowstone Falls",
-    "year": "1933\u20131942",
-    "credit": "U.S. National Archives (public domain)",
-    "file": "ansel-adams--yellowstone-falls.jpg"
+    "photographer": "Paul Strand",
+    "title": "Wall Street, New York",
+    "year": "1915",
+    "credit": "Public domain, via Wikimedia Commons",
+    "file": "paul-strand--wall-street-new-york.jpg"
   }
 }
