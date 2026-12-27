@@ -1,26 +1,6 @@
 {
-  "generated": "2026-12-27T08:10:17.117091+11:00",
-  "weather": {
-    "temp": 18,
-    "feels": 20,
-    "cond": "Fog",
-    "today_hi": 30,
-    "today_lo": 14,
-    "days": [
-      {
-        "label": "Mon 28",
-        "cond": "Mainly clear",
-        "hi": 32,
-        "lo": 18
-      },
-      {
-        "label": "Tue 29",
-        "cond": "Fog",
-        "hi": 30,
-        "lo": 18
-      }
-    ]
-  },
+  "generated": "2026-12-28T08:10:29.152681+11:00",
+  "weather": null,
   "stocks": [
     {
       "sym": "AAPL",
@@ -46,21 +26,21 @@
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "status": "Go for Launch",
+    "status": "Launch Successful",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Sun 27 Dec, 9:13 AM",
-    "countdown": "in ~1 hours"
+    "when": "Sun 27 Dec, 9:28 AM",
+    "countdown": "imminent"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
-          "teaser": "Tesla FSD turns Grok into a professional chauffeur while adding garage parking orientation for owners.",
-          "link": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
+          "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk\u2019s car sharing pitch",
+          "teaser": "A Cybercab owner shows his car driving off to charge while he walks his dog.",
+          "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
           "source": "Teslarati",
-          "age": "4h ago"
+          "age": "2h ago"
         }
       ]
     },
@@ -68,11 +48,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
-          "teaser": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company\u2019s Starlink constellation. Liftof is scheduled for 2:13 p.m. PST (5:13 p.m. EST / 2213 UTC).",
-          "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
-          "source": "Spaceflight Now",
-          "age": "5h ago"
+          "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
+          "teaser": "Musk says SpaceX will transfer 2 shares to Trump Accounts claimed after last week's distribution.",
+          "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
+          "source": "Teslarati",
+          "age": "12h ago"
         }
       ]
     },
@@ -80,20 +60,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "teaser": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-          "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+          "teaser": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
           "source": "TechCrunch",
-          "age": "2h ago"
+          "age": "1h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Paul Strand",
-    "title": "Wall Street, New York",
-    "year": "1915",
+    "photographer": "Lewis Hine",
+    "title": "Power House Mechanic Working on a Steam Pump",
+    "year": "1920",
     "credit": "Public domain, via Wikimedia Commons",
-    "file": "paul-strand--wall-street-new-york.jpg"
+    "file": "lewis-hine--power-house-mechanic-working-on-a-steam-pump.jpg"
   }
 }
