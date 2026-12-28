@@ -1,44 +1,64 @@
 {
-  "generated": "2026-12-28T08:10:29.152681+11:00",
-  "weather": null,
+  "generated": "2026-12-29T08:10:17.572677+11:00",
+  "weather": {
+    "temp": 23,
+    "feels": 28,
+    "cond": "Fog",
+    "today_hi": 30,
+    "today_lo": 20,
+    "days": [
+      {
+        "label": "Wed 30",
+        "cond": "Light drizzle",
+        "hi": 38,
+        "lo": 20
+      },
+      {
+        "label": "Thu 31",
+        "cond": "Showers",
+        "hi": 22,
+        "lo": 17
+      }
+    ]
+  },
   "stocks": [
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 345.67,
-      "chg": 3.240007324218766,
-      "pct": 0.946180940197742
+      "price": 343.76,
+      "chg": -1.910013427734384,
+      "pct": -0.5525539831454575
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 393.52,
-      "chg": -0.4999890136718932,
-      "pct": -0.12689432709327456
+      "price": 385.83,
+      "chg": -7.689989013671891,
+      "pct": -1.9541546118016184
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 155.15,
-      "chg": 0.23999633789063068,
-      "pct": 0.15492630057262932
+      "price": 154.47,
+      "chg": -0.6799938964843761,
+      "pct": -0.4382816134289158
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "status": "Launch Successful",
+    "name": "Falcon 9 Block 5 | USSF-494",
+    "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Sun 27 Dec, 9:28 AM",
-    "countdown": "imminent"
+    "when": "Wed 30 Dec, 12:20 PM",
+    "countdown": "in ~28 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk\u2019s car sharing pitch",
-          "teaser": "A Cybercab owner shows his car driving off to charge while he walks his dog.",
-          "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
+          "title": "MotorTrend slaps Tesla FSD with addiction warning",
+          "teaser": "MotorTrend's Ed Loh says he is addicted to Tesla FSD after 8,000 Model Y miles.",
+          "link": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
           "source": "Teslarati",
           "age": "2h ago"
         }
@@ -52,7 +72,7 @@
           "teaser": "Musk says SpaceX will transfer 2 shares to Trump Accounts claimed after last week's distribution.",
           "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
           "source": "Teslarati",
-          "age": "12h ago"
+          "age": "36h ago"
         }
       ]
     },
@@ -60,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
-          "teaser": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "teaser": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
           "source": "TechCrunch",
-          "age": "1h ago"
+          "age": "just now"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Lewis Hine",
-    "title": "Power House Mechanic Working on a Steam Pump",
-    "year": "1920",
-    "credit": "Public domain, via Wikimedia Commons",
-    "file": "lewis-hine--power-house-mechanic-working-on-a-steam-pump.jpg"
+    "photographer": "Ansel Adams",
+    "title": "Canyon de Chelly National Monument",
+    "year": "1933\u20131942",
+    "credit": "U.S. National Archives (public domain)",
+    "file": "ansel-adams--canyon-de-chelly-national-monument.jpg"
   }
 }
