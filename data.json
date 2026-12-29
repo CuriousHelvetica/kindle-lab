@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-29T08:10:17.572677+11:00",
+  "generated": "2026-12-30T08:10:20.697052+11:00",
   "weather": {
-    "temp": 23,
+    "temp": 29,
     "feels": 28,
-    "cond": "Fog",
-    "today_hi": 30,
+    "cond": "Clear",
+    "today_hi": 38,
     "today_lo": 20,
     "days": [
-      {
-        "label": "Wed 30",
-        "cond": "Light drizzle",
-        "hi": 38,
-        "lo": 20
-      },
       {
         "label": "Thu 31",
         "cond": "Showers",
         "hi": 22,
         "lo": 17
+      },
+      {
+        "label": "Fri 1",
+        "cond": "Light drizzle",
+        "hi": 22,
+        "lo": 14
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 343.76,
-      "chg": -1.910013427734384,
-      "pct": -0.5525539831454575
+      "price": 343.4,
+      "chg": -0.36000976562502274,
+      "pct": -0.10472706405566977
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 385.83,
-      "chg": -7.689989013671891,
-      "pct": -1.9541546118016184
+      "price": 384.24,
+      "chg": -1.589986572265616,
+      "pct": -0.41209512676584376
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 154.47,
-      "chg": -0.6799938964843761,
-      "pct": -0.4382816134289158
+      "price": 154.5,
+      "chg": 0.029998779296875,
+      "pct": 0.019420456438019606
     }
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | USSF-494",
     "status": "Go for Launch",
     "pad": "Vandenberg SFB, CA, USA",
-    "when": "Wed 30 Dec, 12:20 PM",
-    "countdown": "in ~28 hours"
+    "when": "Wed 30 Dec, 12:28 PM",
+    "countdown": "in ~4 hours"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "MotorTrend slaps Tesla FSD with addiction warning",
-          "teaser": "MotorTrend's Ed Loh says he is addicted to Tesla FSD after 8,000 Model Y miles.",
-          "link": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
+          "title": "Tesla is already improving its Tap to Park feature among other complaints",
+          "teaser": "Tesla is already improving its Tap to Park feature, which rolled out with Full Self-Driving version 15.2 on Christmas night, Director of Engineering for FSD and Robotaxi, Phil Duan, said. Duan also indicated that there would be some speed improvements, which are pertinently targeted toward the Model Y L, as owners of that Model Y",
+          "link": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
           "source": "Teslarati",
-          "age": "2h ago"
+          "age": "4h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
-          "teaser": "Musk says SpaceX will transfer 2 shares to Trump Accounts claimed after last week's distribution.",
-          "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
-          "source": "Teslarati",
-          "age": "36h ago"
+          "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+          "teaser": "The USSF-494 mission will carry satellites supporting the U.S. Space Force\u2019s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+          "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+          "source": "Spaceflight Now",
+          "age": "3h ago"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "teaser": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "teaser": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+          "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
           "source": "TechCrunch",
           "age": "just now"
         }
@@ -90,10 +90,10 @@
     }
   ],
   "photo": {
-    "photographer": "Ansel Adams",
-    "title": "Canyon de Chelly National Monument",
-    "year": "1933\u20131942",
-    "credit": "U.S. National Archives (public domain)",
-    "file": "ansel-adams--canyon-de-chelly-national-monument.jpg"
+    "photographer": "Dorothea Lange",
+    "title": "Migrant Mother",
+    "year": "1936",
+    "credit": "U.S. Library of Congress (public domain)",
+    "file": "dorothea-lange--migrant-mother.jpg"
   }
 }
