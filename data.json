@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-30T08:10:20.697052+11:00",
+  "generated": "2026-12-31T10:38:38.453654+11:00",
   "weather": {
-    "temp": 29,
-    "feels": 28,
-    "cond": "Clear",
-    "today_hi": 38,
-    "today_lo": 20,
+    "temp": 21,
+    "feels": 21,
+    "cond": "Light drizzle",
+    "today_hi": 22,
+    "today_lo": 17,
     "days": [
       {
-        "label": "Thu 31",
-        "cond": "Showers",
-        "hi": 22,
-        "lo": 17
-      },
-      {
         "label": "Fri 1",
-        "cond": "Light drizzle",
+        "cond": "Thunderstorm",
         "hi": 22,
         "lo": 14
+      },
+      {
+        "label": "Sat 2",
+        "cond": "Light showers",
+        "hi": 24,
+        "lo": 15
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 343.4,
-      "chg": -0.36000976562502274,
-      "pct": -0.10472706405566977
+      "price": 339.98,
+      "chg": -3.419993896484357,
+      "pct": -0.995921362047342
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 384.24,
-      "chg": -1.589986572265616,
-      "pct": -0.41209512676584376
+      "price": 387.54,
+      "chg": 3.3000097656250205,
+      "pct": 0.8588407894795418
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 154.5,
-      "chg": 0.029998779296875,
-      "pct": 0.019420456438019606
+      "price": 151.0,
+      "chg": -3.5,
+      "pct": -2.26537216828479
     }
   ],
   "launch": {
-    "name": "Falcon 9 Block 5 | USSF-494",
-    "status": "Go for Launch",
-    "pad": "Vandenberg SFB, CA, USA",
-    "when": "Wed 30 Dec, 12:28 PM",
-    "countdown": "in ~4 hours"
+    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+    "status": "To Be Confirmed",
+    "pad": "Cape Canaveral SFS, FL, USA",
+    "when": "Fri 8 Jan, 10:49 AM",
+    "countdown": "in ~8 days"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla is already improving its Tap to Park feature among other complaints",
-          "teaser": "Tesla is already improving its Tap to Park feature, which rolled out with Full Self-Driving version 15.2 on Christmas night, Director of Engineering for FSD and Robotaxi, Phil Duan, said. Duan also indicated that there would be some speed improvements, which are pertinently targeted toward the Model Y L, as owners of that Model Y",
-          "link": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
+          "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
+          "teaser": "Elon Musk says Tesla will adjust its terms so riders can bring pets in Cybercabs.",
+          "link": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
           "source": "Teslarati",
-          "age": "4h ago"
+          "age": "6h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
-          "teaser": "The USSF-494 mission will carry satellites supporting the U.S. Space Force\u2019s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+          "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
+          "teaser": "The USSF-494 mission will carry satellites supporting the U.S. Space Force\u2019s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is delayed to no earlier than Jan. 3, 2027.",
           "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
           "source": "Spaceflight Now",
-          "age": "3h ago"
+          "age": "29h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-          "teaser": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-          "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-          "source": "TechCrunch",
-          "age": "just now"
+          "title": "Why demos don\u2019t ship: Inside Anyware Robotics\u2019 deployment engine for physical AI",
+          "teaser": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor.",
+          "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+          "source": "The Robot Report",
+          "age": "2h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Dorothea Lange",
-    "title": "Migrant Mother",
-    "year": "1936",
-    "credit": "U.S. Library of Congress (public domain)",
-    "file": "dorothea-lange--migrant-mother.jpg"
+    "photographer": "Clarence H. White",
+    "title": "The Orchard",
+    "year": "1902",
+    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
+    "file": "clarence-h-white--the-orchard.jpg"
   }
 }
