@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-31T10:38:38.453654+11:00",
+  "generated": "2027-01-01T08:10:13.823216+11:00",
   "weather": {
-    "temp": 21,
-    "feels": 21,
-    "cond": "Light drizzle",
+    "temp": 16,
+    "feels": 15,
+    "cond": "Clear",
     "today_hi": 22,
-    "today_lo": 17,
+    "today_lo": 14,
     "days": [
       {
-        "label": "Fri 1",
-        "cond": "Thunderstorm",
-        "hi": 22,
+        "label": "Sat 2",
+        "cond": "Light drizzle",
+        "hi": 24,
         "lo": 14
       },
       {
-        "label": "Sat 2",
-        "cond": "Light showers",
-        "hi": 24,
-        "lo": 15
+        "label": "Sun 3",
+        "cond": "Light drizzle",
+        "hi": 30,
+        "lo": 16
       }
     ]
   },
@@ -25,42 +25,42 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 339.98,
-      "chg": -3.419993896484357,
-      "pct": -0.995921362047342
+      "price": 337.33,
+      "chg": -2.650010986328141,
+      "pct": -0.7794608214289127
     },
     {
       "sym": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 387.54,
-      "chg": 3.3000097656250205,
-      "pct": 0.8588407894795418
+      "price": 389.99,
+      "chg": 2.449991455078134,
+      "pct": 0.6321905870511282
     },
     {
       "sym": "SPCX",
       "name": "Space Exploration Technologies",
-      "price": 151.0,
-      "chg": -3.5,
-      "pct": -2.26537216828479
+      "price": 152.34,
+      "chg": 1.3400000000000034,
+      "pct": 0.8874172185430487
     }
   ],
   "launch": {
     "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-    "status": "To Be Confirmed",
+    "status": "Go for Launch",
     "pad": "Cape Canaveral SFS, FL, USA",
-    "when": "Fri 8 Jan, 10:49 AM",
-    "countdown": "in ~8 days"
+    "when": "Fri 8 Jan, 10:59 AM",
+    "countdown": "in ~7 days"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
-          "teaser": "Elon Musk says Tesla will adjust its terms so riders can bring pets in Cybercabs.",
-          "link": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
+          "title": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
+          "teaser": "Tesla\u2019s new Tap to Go feature that was introduced with the Full Self-Driving v15.2 update solved what was previously my biggest complaint about the suite. I\u2019ve had my Tesla for about a year and a half now, I\u2019ve subscribed to Full Self-Driving for the entire duration of my ownership experience and my biggest gripe has",
+          "link": "https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/",
           "source": "Teslarati",
-          "age": "6h ago"
+          "age": "just now"
         }
       ]
     },
@@ -72,7 +72,7 @@
           "teaser": "The USSF-494 mission will carry satellites supporting the U.S. Space Force\u2019s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is delayed to no earlier than Jan. 3, 2027.",
           "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
           "source": "Spaceflight Now",
-          "age": "29h ago"
+          "age": "2d ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "Why demos don\u2019t ship: Inside Anyware Robotics\u2019 deployment engine for physical AI",
-          "teaser": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor.",
-          "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
-          "source": "The Robot Report",
-          "age": "2h ago"
+          "title": "AI is coming up with math that even experts find strange",
+          "teaser": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "source": "TechCrunch",
+          "age": "1h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Clarence H. White",
-    "title": "The Orchard",
-    "year": "1902",
-    "credit": "The Metropolitan Museum of Art, Open Access (public domain)",
-    "file": "clarence-h-white--the-orchard.jpg"
+    "photographer": "Carleton Watkins",
+    "title": "Cathedral Rock, Yosemite",
+    "year": "1861",
+    "credit": "Public domain, via Wikimedia Commons",
+    "file": "carleton-watkins--cathedral-rock-yosemite.jpg"
   }
 }
