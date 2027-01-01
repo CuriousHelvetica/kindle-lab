@@ -1,23 +1,23 @@
 {
-  "generated": "2027-01-01T08:10:13.823216+11:00",
+  "generated": "2027-01-02T08:10:16.333513+11:00",
   "weather": {
-    "temp": 16,
-    "feels": 15,
+    "temp": 18,
+    "feels": 18,
     "cond": "Clear",
-    "today_hi": 22,
+    "today_hi": 24,
     "today_lo": 14,
     "days": [
-      {
-        "label": "Sat 2",
-        "cond": "Light drizzle",
-        "hi": 24,
-        "lo": 14
-      },
       {
         "label": "Sun 3",
         "cond": "Light drizzle",
         "hi": 30,
         "lo": 16
+      },
+      {
+        "label": "Mon 4",
+        "cond": "Light drizzle",
+        "hi": 28,
+        "lo": 18
       }
     ]
   },
@@ -49,18 +49,18 @@
     "status": "Go for Launch",
     "pad": "Cape Canaveral SFS, FL, USA",
     "when": "Fri 8 Jan, 10:59 AM",
-    "countdown": "in ~7 days"
+    "countdown": "in ~6 days"
   },
   "news": [
     {
       "tag": "Tesla",
       "items": [
         {
-          "title": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
-          "teaser": "Tesla\u2019s new Tap to Go feature that was introduced with the Full Self-Driving v15.2 update solved what was previously my biggest complaint about the suite. I\u2019ve had my Tesla for about a year and a half now, I\u2019ve subscribed to Full Self-Driving for the entire duration of my ownership experience and my biggest gripe has",
-          "link": "https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/",
+          "title": "Tesla seat patent reveals a quieter way to build cars faster",
+          "teaser": "Tesla seat patent shows wiring built into the frame to save manufacturing time and cost",
+          "link": "https://www.teslarati.com/tesla-seat-patent-wiring-assembly/",
           "source": "Teslarati",
-          "age": "just now"
+          "age": "1h ago"
         }
       ]
     },
@@ -68,11 +68,11 @@
       "tag": "SpaceX",
       "items": [
         {
-          "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
-          "teaser": "The USSF-494 mission will carry satellites supporting the U.S. Space Force\u2019s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is delayed to no earlier than Jan. 3, 2027.",
-          "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
-          "source": "Spaceflight Now",
-          "age": "2d ago"
+          "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+          "teaser": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.",
+          "link": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+          "source": "Space.com",
+          "age": "5h ago"
         }
       ]
     },
@@ -80,20 +80,20 @@
       "tag": "AI & Robotics",
       "items": [
         {
-          "title": "AI is coming up with math that even experts find strange",
-          "teaser": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-          "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-          "source": "TechCrunch",
-          "age": "1h ago"
+          "title": "Video Friday: Feeling the Board Is the Best Way to Learn Ollies",
+          "teaser": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.",
+          "link": "https://spectrum.ieee.org/video-friday-skateboarding-robot",
+          "source": "IEEE Spectrum",
+          "age": "3h ago"
         }
       ]
     }
   ],
   "photo": {
-    "photographer": "Carleton Watkins",
-    "title": "Cathedral Rock, Yosemite",
-    "year": "1861",
-    "credit": "Public domain, via Wikimedia Commons",
-    "file": "carleton-watkins--cathedral-rock-yosemite.jpg"
+    "photographer": "Arthur Rothstein",
+    "title": "Farmer and Sons Walking in a Dust Storm, Cimarron County, Oklahoma",
+    "year": "1936",
+    "credit": "U.S. Library of Congress (public domain)",
+    "file": "arthur-rothstein--farmer-and-sons-walking-in-a-dust-storm-cimarron-county-okla.jpg"
   }
 }
